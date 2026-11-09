@@ -14,23 +14,27 @@ GPU AI service are **not implemented yet**.
 EnglishTestCompro/
 ├── .gitignore
 ├── README.md
-└── backend/
-    ├── app/
-    │   ├── main.py          Application factory and entry point
-    │   ├── api/             Versioned routes and health checks
-    │   ├── core/            Configuration
-    │   ├── db/              Models and database sessions
-    │   └── modules/         Business modules
-    ├── alembic/             Database migrations
-    ├── tests/
-    ├── scripts/init_env.py  Local environment setup
-    ├── .env.example
-    ├── Dockerfile
-    ├── compose.yaml
-    ├── Makefile
-    ├── alembic.ini
-    ├── pyproject.toml
-    └── uv.lock
+├── backend/
+│   ├── app/
+│   │   ├── main.py          Application factory and entry point
+│   │   ├── api/             Versioned routes and health checks
+│   │   ├── core/            Configuration
+│   │   ├── db/              Models and database sessions
+│   │   └── modules/         Business modules
+│   ├── alembic/             Database migrations
+│   ├── tests/
+│   ├── scripts/init_env.py  Local environment setup
+│   ├── .env.example
+│   ├── Dockerfile
+│   ├── compose.yaml
+│   ├── Makefile
+│   ├── alembic.ini
+│   ├── pyproject.toml
+│   └── uv.lock
+└── frontend/                Flutter mobile application
+    ├── lib/                 Application UI, screens, and state
+    ├── design/              Mockup UI designs
+    └── pubspec.yaml         Flutter dependencies
 ```
 
 ## Requirements
