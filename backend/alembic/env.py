@@ -1,4 +1,5 @@
 import asyncio
+import sys
 from logging.config import fileConfig
 
 from sqlalchemy import Connection, pool
@@ -50,5 +51,7 @@ async def run_migrations_online() -> None:
 
 if context.is_offline_mode():
     run_migrations_offline()
+elif sys.platform == "win32":
+    asyncio.run(run_migrations_online(), loop_factory=asyncio.SelectorEventLoop)
 else:
     asyncio.run(run_migrations_online())

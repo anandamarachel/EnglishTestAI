@@ -1,3 +1,4 @@
+# ===== Backend (Python / FastAPI) =====
 .env
 .env.*
 !.env.example
@@ -16,9 +17,31 @@ build/
 .idea/
 .vscode/
 *.log
-storage/
+backend/storage/
+# Local password-reset outbox and other runtime files
+var/
 
-# Flutter / Dart
+# ===== Frontend (Flutter) =====
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+**/.idea/
+
+# Flutter/Dart/Pub related
 **/doc/api/
 **/ios/Flutter/.last_build_id
 .dart_tool/
@@ -29,10 +52,16 @@ storage/
 **/.flutter-plugins-dependencies
 .pub-cache/
 .pub/
+build/
 **/build/
+
+# Symbolication related
 app.*.symbols
+
+# Obfuscation related
 app.*.map.json
+
+# Android Studio will place build artifacts here
 **/android/app/debug
 **/android/app/profile
 **/android/app/release
-
