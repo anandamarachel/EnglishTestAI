@@ -4,10 +4,13 @@
     <!-- Records voice turns for the Speaking practice. -->
     <uses-permission android:name="android.permission.RECORD_AUDIO"/>
 
+    <!-- Note: usesCleartextTraffic="true" allows local LAN HTTP testing in release APK.
+         Remove or set false before publishing to production over HTTPS. -->
     <application
         android:label="English Day"
         android:name="${applicationName}"
-        android:icon="@mipmap/ic_launcher">
+        android:icon="@mipmap/ic_launcher"
+        android:usesCleartextTraffic="true">
         <activity
             android:name=".MainActivity"
             android:exported="true"

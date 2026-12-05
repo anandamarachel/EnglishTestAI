@@ -32,7 +32,10 @@ async def main() -> int:
     stop = asyncio.Event()
     loop = asyncio.get_running_loop()
     for sig in (signal.SIGINT, signal.SIGTERM):
-        loop.add_signal_handler(sig, stop.set)
+        try:
+            loop.add_signal_handler(sig, stop.set)
+        except NotImplementedError:
+            signal.signal(sig, lambda *_: loop.call_soon_threadsafe(stop.set))
     logger.info("Worker started (concurrency=%s)", settings.worker_concurrency)
     try:
         await Worker(settings, database, engine).run_forever(stop)
@@ -43,4 +46,6 @@ async def main() -> int:
 
 
 if __name__ == "__main__":
+    if sys.platform == "win32":
+        sys.exit(asyncio.run(main(), loop_factory=asyncio.SelectorEventLoop))
     sys.exit(asyncio.run(main()))

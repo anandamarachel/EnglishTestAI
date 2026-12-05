@@ -17,7 +17,7 @@ build/
 .idea/
 .vscode/
 *.log
-storage/
+backend/storage/
 # Local password-reset outbox and other runtime files
 var/
 backups/
