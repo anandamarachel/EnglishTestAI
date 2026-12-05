@@ -438,16 +438,18 @@ They are skipped by default and must never point at production data.
 - `APP_ENV=production` disables interactive docs and the OpenAPI endpoint.
 - Health endpoints intentionally expose only status; readiness checks connectivity,
   not migration state or AI availability. Verify migrations during deployment.
-- This is a development Compose configuration. Its bootstrap database user is a
-  PostgreSQL superuser. Before VPS deployment, use separate migration and restricted
-  application roles, private database networking, HTTPS at a reverse proxy,
-  server-managed secrets, tested backups, and resource limits.
+- **Deploying to one server:** follow [backend/deploy/README.md](backend/deploy/README.md)
+  (Azure for Students VM). It adds HTTPS through Caddy, keeps PostgreSQL and the API on
+  Docker's private network, generates secrets on the server, and backs up the database
+  and audio. Not covered yet: separate migration and restricted application database
+  roles (the app still uses the bootstrap superuser), container resource limits, and
+  off-server backups.
 - Authentication, owner-only access to every resource, upload validation and
   per-process auth rate limits are implemented. Shared rate limiting (including
   generation/uploads) and AI service authentication still need implementation before
   exposing the API publicly.
 - Password recovery email delivery is not configured yet (production returns 503).
-- No cloud deployment or AI model download is configured.
+- No managed cloud services are used; the VM, its backups and the 9router key are managed by hand.
 
 Implementation references: [uv Docker guide](https://docs.astral.sh/uv/guides/integration/docker/),
 [Alembic cookbook](https://alembic.sqlalchemy.org/en/latest/cookbook.html), and

@@ -20,6 +20,7 @@ build/
 storage/
 # Local password-reset outbox and other runtime files
 var/
+backups/
 
 # ===== Frontend (Flutter) =====
 # Miscellaneous
