@@ -1,12 +1,38 @@
 # HTTPS front door. Caddy gets and renews a free Let's Encrypt certificate for DOMAIN.
 # No access log: request lines could reveal what students do.
+#
+#   /api/*    -> the FastAPI backend
+#   /admin/*  -> the web admin (static Flutter build in ./admin-web, see deploy/README.md)
+#   /         -> redirects to /admin/
 {$DOMAIN} {
 	encode zstd gzip
-	reverse_proxy api:8000
+
+	handle /api/* {
+		reverse_proxy api:8000
+	}
+
+	redir / /admin/
+	redir /admin /admin/
+
+	# The web admin is a single-page app: unknown paths (e.g. /admin/students/<id> after a
+	# reload) get index.html and the app shows the right page.
+	handle_path /admin/* {
+		root * /srv/admin
+		try_files {path} /index.html
+		# Always revalidate, so a new build is picked up without a hard refresh.
+		header Cache-Control "no-cache"
+		file_server
+	}
+
+	handle {
+		reverse_proxy api:8000
+	}
+
 	header {
 		Strict-Transport-Security "max-age=31536000"
 		X-Content-Type-Options "nosniff"
 		Referrer-Policy "no-referrer"
+		X-Frame-Options "DENY"
 		-Server
 	}
 }

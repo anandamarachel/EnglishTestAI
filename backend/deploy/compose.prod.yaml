@@ -32,6 +32,8 @@ services:
       - "443:443/udp"
     volumes:
       - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      # Web admin build, uploaded from a developer computer (deploy/build-admin-web.sh).
+      - ./admin-web:/srv/admin:ro
       # HTTPS certificates; keep this volume so Let's Encrypt is not asked again.
       - caddy_data:/data
       - caddy_config:/config

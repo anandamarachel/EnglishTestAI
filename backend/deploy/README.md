@@ -7,7 +7,8 @@ are public; the database and API stay on Docker's private network.
 | File | Purpose |
 |---|---|
 | `compose.prod.yaml` | Production overlay on top of `compose.yaml` (adds Caddy, hides other ports) |
-| `Caddyfile` | HTTPS and reverse proxy to the API |
+| `Caddyfile` | HTTPS; `/api/*` to the API, `/admin/*` to the web admin, `/` redirects to `/admin/` |
+| `build-admin-web.sh` | Builds the web admin for the server (run on a computer with Flutter) |
 | `env.production.example` | Template for the server's `.env` |
 | `init-env.sh` | Creates `.env` with random secrets (`make prod-env`) |
 | `backup.sh` | Backs up the database and audio into `backups/` (`make prod-backup`) |
@@ -58,7 +59,7 @@ test recordings:
 ```sh
 rsync -av -e "ssh -i ~/.ssh/englishday.pem" \
   --exclude .env --exclude .venv --exclude var --exclude backups \
-  --exclude stress_results --exclude jawaban.wav --exclude __pycache__ \
+  --exclude stress_results --exclude jawaban.wav --exclude __pycache__ --exclude admin-web \
   backend/ azureuser@YOUR_DOMAIN:~/english-day/backend/
 ```
 
@@ -81,6 +82,46 @@ make prod-logs       # the worker should say "Using AI engine: 9router ..."
 ```
 
 Swagger (`/docs`) is turned off in production on purpose.
+
+## 4b. Classes and the first admin
+
+Students must choose a class when they register, so add the school's classes first:
+
+```sh
+make prod-classes ARGS="add X-A --grade 10 --homeroom 'Ibu Sari'"
+make prod-classes                       # list classes and student counts
+make prod-classes ARGS="update X-A --name X-1"
+make prod-classes ARGS="delete X-1"     # only when no student is in it
+```
+
+Create a web admin account (it asks for the password twice):
+
+```sh
+make prod-create-admin EMAIL=admin@sman10gowa.sch.id NAME="Admin Sekolah"
+```
+
+Forgot the admin password? Set a new one (logs out the old sessions):
+
+```sh
+docker compose -f compose.yaml -f deploy/compose.prod.yaml --profile full run --rm --no-deps \
+  migrate python -m app.modules.admin.create_admin --email admin@sman10gowa.sch.id --reset-password
+```
+
+## 4c. Web admin
+
+The web admin is served by Caddy at `https://YOUR_DOMAIN/admin/` (same domain as the API,
+so no CORS setting is needed). Build it on your computer, then upload it:
+
+```sh
+backend/deploy/build-admin-web.sh YOUR_DOMAIN
+rsync -av --delete -e "ssh -i ~/.ssh/englishday.pem" admin/build/web/ \
+  azureuser@YOUR_DOMAIN:~/english-day/backend/admin-web/
+```
+
+Upload **before** the first `make prod-start` that includes the web admin: otherwise
+Docker creates an empty `admin-web` folder owned by root and the upload is refused (fix:
+`sudo chown -R azureuser: ~/english-day/backend/admin-web`). After that first start, new
+uploads are live at once (a browser reload picks them up).
 
 ## 5. Daily backups
 
@@ -110,7 +151,7 @@ The APK is in `build/app/outputs/flutter-apk/app-release.apk`; share it with the
 ## 7. Updating the code
 
 Repeat the `rsync` from step 3, then on the server run `make prod-start` again. It rebuilds,
-applies new migrations and keeps all data.
+applies new migrations and keeps all data. For web admin changes, repeat step 4c.
 
 ## 8. When the month is over
 
