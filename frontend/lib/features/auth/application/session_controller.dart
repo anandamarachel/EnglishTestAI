@@ -63,6 +63,7 @@ class SessionController extends AsyncNotifier<Session> {
     required String password,
     required String passwordConfirmation,
     required String role,
+    String? classId,
   }) async {
     await _repo.register(
       displayName: displayName,
@@ -70,6 +71,7 @@ class SessionController extends AsyncNotifier<Session> {
       password: password,
       passwordConfirmation: passwordConfirmation,
       role: role,
+      classId: classId,
     );
     return login(email: email, password: password);
   }

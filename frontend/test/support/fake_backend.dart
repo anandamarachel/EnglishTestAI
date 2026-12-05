@@ -78,7 +78,18 @@ Map<String, dynamic> userJson({String name = 'Rina Amelia'}) => {
       'email': 'rina@example.test',
       'display_name': name,
       'user_role': 'student',
+      'school_class': {'class_id': classJson['class_id'], 'name': 'X-A', 'grade': 10},
       'created_at': '2026-11-09T08:00:00Z',
+    };
+
+const classJson = <String, Object>{'class_id': '30000000-0000-4000-8000-000000000001', 'name': 'X-A', 'grade': 10};
+
+/// `GET /classes` body.
+Map<String, dynamic> classesJson() => {
+      'items': [
+        classJson,
+        {'class_id': '30000000-0000-4000-8000-000000000002', 'name': 'XI-B', 'grade': 11},
+      ],
     };
 
 Map<String, dynamic> tokensJson(String access, String refresh) => {

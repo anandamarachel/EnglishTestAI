@@ -19,8 +19,8 @@ Aplikasi mencakup seluruh state visual yang dirancang dalam folder desain:
 - **Login** (`Akun · login.png`) — Form masuk (email & password dengan toggle show/hide).
 - **Login Loading** (`Akun · login-loading.png`) — State tombol `Masuk…` dengan progress indicator.
 - **Login Error** (`Akun · login-error.png`) — Banner peringatan `Email atau password salah` + tombol `Coba lagi`.
-- **Register** (`Akun · register.png`) — Form pendaftaran akun, pilihan peran (Siswa / Guru).
-- **Register Error** (`Akun · register-error.png`) — Validasi field (nama wajib diisi, format email, password min. 8 karakter, konfirmasi password tidak cocok).
+- **Register** (`Akun · register.png`) — Form pendaftaran akun, pilihan peran (Siswa / Guru). Siswa wajib memilih kelas (daftar dari `GET /classes`, dikelompokkan per kelas X/XI/XII); guru tidak memilih kelas. Jika belum ada kelas, buat dulu di backend: `make classes ARGS="add X-A --grade 10"`.
+- **Register Error** (`Akun · register-error.png`) — Validasi field (nama wajib diisi, format email, password min. 8 karakter, konfirmasi password tidak cocok, kelas belum dipilih).
 
 ### 2. Dashboard
 - **Dashboard - Lanjutkan Latihan** (`Dashboard · lanjutkan latihan.png`) — Header sapaan personal `Halo, Rina`, avatar inisial `RA`, card resume latihan terakhir (`Reading · The Lost Kite`), dan 4 menu modul latihan.

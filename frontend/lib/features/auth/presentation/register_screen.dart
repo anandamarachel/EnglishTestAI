@@ -1,12 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import 'package:english_day/core/network/api_exception.dart';
+import 'package:english_day/core/network/api_exception.dart' hide FieldError;
 import 'package:english_day/core/theme/app_theme.dart';
 import 'package:english_day/core/widgets/app_button.dart';
 import 'package:english_day/core/widgets/app_text_field.dart';
 import 'package:english_day/core/widgets/common.dart';
 import 'package:english_day/features/auth/application/session_controller.dart';
+import 'package:english_day/features/auth/data/auth_repository.dart';
+import 'package:english_day/features/auth/data/school_class.dart';
 import 'package:english_day/features/auth/data/user.dart';
 import 'package:english_day/features/dashboard/presentation/dashboard_screen.dart';
 
@@ -27,7 +29,10 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
   late final _password = TextEditingController(text: widget.showErrors ? '123456' : '');
   late final _confirm = TextEditingController(text: widget.showErrors ? '123456789' : '');
   String _role = 'Siswa';
+  String? _classId;
   bool _loading = false;
+
+  bool get _isStudent => roleByLabel[_role] == 'student';
   Map<String, String?> _errors = {};
 
   @override
@@ -62,6 +67,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
       'confirm': _confirm.text != _password.text || _confirm.text.isEmpty
           ? 'Konfirmasi password tidak sama.'
           : null,
+      'class': _isStudent && _classId == null ? 'Pilih kelas kamu.' : null,
     };
   }
 
@@ -71,12 +77,14 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
     'email': 'email',
     'password': 'password',
     'password_confirmation': 'confirm',
+    'class_id': 'class',
   };
   static const _apiFieldMessage = {
     'name': 'Nama lengkap belum sesuai.',
     'email': 'Masukkan email yang valid.',
     'password': 'Password belum memenuhi syarat (8–256 karakter).',
     'confirm': 'Konfirmasi password tidak sama.',
+    'class': 'Kelas ini tidak tersedia lagi. Pilih kelas lain.',
   };
 
   Future<void> _submit() async {
@@ -92,6 +100,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
             password: _password.text,
             passwordConfirmation: _confirm.text,
             role: roleByLabel[_role]!,
+            classId: _isStudent ? _classId : null,
           );
       if (!mounted) return;
       Navigator.of(context).pushAndRemoveUntil(
@@ -105,6 +114,11 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
         if (e.code == 'EMAIL_ALREADY_REGISTERED') {
           _errors = {..._errors, 'email': 'Email ini sudah terdaftar. Silakan masuk.'};
         } else if (e.details.isNotEmpty) {
+          if (e.details.any((d) => d.field == 'class_id')) {
+            // The class was removed meanwhile: reload the list and ask again.
+            _classId = null;
+            ref.invalidate(classesProvider);
+          }
           _errors = {
             ..._errors,
             for (final d in e.details)
@@ -177,9 +191,87 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                   ),
               ],
             ),
+            if (_isStudent) ...[
+              const SizedBox(height: 20),
+              _ClassPicker(
+                selectedId: _classId,
+                errorText: _errors['class'],
+                onSelected: (id) => setState(() {
+                  _classId = id;
+                  _errors = {..._errors, 'class': null};
+                }),
+              ),
+            ],
           ],
         ),
       ),
+    );
+  }
+}
+
+/// The student's class, grouped by grade (Kelas X, XI, XII), from `GET /classes`.
+class _ClassPicker extends ConsumerWidget {
+  const _ClassPicker({required this.selectedId, required this.onSelected, this.errorText});
+
+  final String? selectedId;
+  final ValueChanged<String> onSelected;
+  final String? errorText;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final classes = ref.watch(classesProvider);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text('Kelas', style: AppText.label),
+        const SizedBox(height: 8),
+        classes.when(
+          loading: () => const SkeletonBlock(height: 48),
+          error: (_, __) => Row(
+            children: [
+              Expanded(
+                child: Text('Daftar kelas belum bisa dimuat.',
+                    style: AppText.sans(size: 14, color: AppColors.textSecondary)),
+              ),
+              TextButton(
+                onPressed: () => ref.invalidate(classesProvider),
+                child: const Text('Coba lagi'),
+              ),
+            ],
+          ),
+          data: (items) {
+            if (items.isEmpty) {
+              return Text('Belum ada kelas. Minta guru atau admin sekolah menambahkannya.',
+                  style: AppText.sans(size: 14, color: AppColors.textSecondary));
+            }
+            final grades = {for (final c in items) c.grade}.toList()..sort();
+            return Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                for (final grade in grades) ...[
+                  Text(SchoolClass.gradeLabel(grade),
+                      style: AppText.sans(size: 13, color: AppColors.textSecondary)),
+                  const SizedBox(height: 6),
+                  Wrap(
+                    spacing: 8,
+                    runSpacing: 8,
+                    children: [
+                      for (final c in items.where((c) => c.grade == grade))
+                        AppChoiceChip(
+                          label: c.name,
+                          selected: c.id == selectedId,
+                          onTap: () => onSelected(c.id),
+                        ),
+                    ],
+                  ),
+                  const SizedBox(height: 12),
+                ],
+              ],
+            );
+          },
+        ),
+        if (errorText != null) FieldError(errorText!),
+      ],
     );
   }
 }

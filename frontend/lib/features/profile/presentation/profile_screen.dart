@@ -97,7 +97,7 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
                 borderRadius: BorderRadius.circular(24),
                 border: Border.all(color: AppColors.primary),
               ),
-              child: Text(user?.roleLabel ?? '',
+              child: Text(user?.roleAndClassLabel ?? '',
                   style: AppText.sans(size: 15, weight: FontWeight.w600, color: AppColors.primary)),
             ),
           ),
