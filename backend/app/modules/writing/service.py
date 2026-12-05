@@ -1,7 +1,9 @@
 """Writing: exercise creation, attempt operations and its AI job handlers."""
 
+import re
 from dataclasses import dataclass
 from decimal import Decimal
+from difflib import SequenceMatcher
 from uuid import UUID
 
 from sqlalchemy import func, select, update
@@ -251,7 +253,38 @@ async def prepare_evaluation(db: AsyncSession, job: AIJob) -> EvaluationInput:
 async def execute_evaluation(engine: AIEngine, data: EvaluationInput) -> WritingEvaluation:
     result = await engine.evaluate_writing(data.request)
     validate_evaluation(data.request, result)
-    return result
+    corrected = faithful_corrected_text(data.request.response_text, result)
+    return result.model_copy(update={"corrected_text": corrected})
+
+
+_WORDS = re.compile(r"\w+")
+
+
+def faithful_corrected_text(original: str, result: WritingEvaluation) -> str:
+    """The corrected version must be the student's own text with fixes, never new content.
+
+    Models sometimes "complete the task" instead (a five-word answer came back as a full
+    essay). When the model's version is not recognisably the student's text, use the
+    student's text with the validated corrections applied instead.
+    """
+    candidate = result.corrected_text.strip()
+    if candidate and _same_text(original, candidate):
+        return candidate
+    text = original
+    for correction in sorted(result.corrections, key=lambda c: c.start, reverse=True):
+        text = text[: correction.start] + correction.replacement + text[correction.end :]
+    return text
+
+
+def _same_text(original: str, corrected: str) -> bool:
+    before = _WORDS.findall(original.lower())
+    after = _WORDS.findall(corrected.lower())
+    if not before or not after:
+        return False
+    # Fixes change some words and add a few (articles, auxiliaries); they never add sentences.
+    if len(after) > len(before) * 1.25 + 3:
+        return False
+    return SequenceMatcher(None, before, after, autojunk=False).ratio() >= 0.7
 
 
 def validate_evaluation(request: WritingEvaluationRequest, result: WritingEvaluation) -> None:

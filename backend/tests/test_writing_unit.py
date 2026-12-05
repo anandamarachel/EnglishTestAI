@@ -9,7 +9,7 @@ from app.ai.contracts import WritingEvaluationRequest as Request
 from app.ai.engine import AIError
 from app.core.config import Settings
 from app.modules.writing import rubric
-from app.modules.writing.service import validate_evaluation
+from app.modules.writing.service import faithful_corrected_text, validate_evaluation
 
 TEXT = "Yesterday i go home."
 
@@ -113,3 +113,29 @@ def test_ai_provider_defaults_and_production_guard() -> None:
     assert Settings(**base, app_env="production").ai_provider == "none"
     with pytest.raises(ValueError):
         Settings(**base, app_env="production", ai_provider="fake")
+
+
+SHORT = "hello my name was ijot"
+SHORT_FIXES = [fix(6, 22, "my name was ijot", "my name is Ijot")]
+
+
+def test_corrected_text_that_invents_content_is_replaced() -> None:
+    essay = (
+        "Hello, my name is Ijot. I am writing to discuss how technology affects our daily "
+        "routines. Technology makes life easier by helping us communicate quickly."
+    )
+    corrected = faithful_corrected_text(SHORT, result(corrections=SHORT_FIXES, corrected=essay))
+    assert corrected == "hello my name is Ijot"  # the student's words with the listed fix
+
+
+def test_faithful_corrected_text_is_kept() -> None:
+    kept = "Hello, my name is Ijot."
+    assert faithful_corrected_text(SHORT, result(corrections=SHORT_FIXES, corrected=kept)) == kept
+    long_text = "Yesterday i go to school with my friend and we was late. " * 5
+    fixed = "Yesterday I went to school with my friend and we were late. " * 5
+    assert faithful_corrected_text(long_text, result(corrected=fixed)) == fixed.strip()
+
+
+def test_blank_corrected_text_falls_back_to_applied_corrections() -> None:
+    blank = result(corrections=SHORT_FIXES, corrected=" ")
+    assert faithful_corrected_text(SHORT, blank) == "hello my name is Ijot"

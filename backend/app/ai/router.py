@@ -423,7 +423,9 @@ Rules:
 - "corrections": the most useful 3-15 fixes, in the order they appear. "original" MUST be copied
   character-for-character from the student text (a short fragment, a few words), "replacement" is the fix.
   category is one of: grammar, spelling, vocabulary, style.
-- "corrected_text": the whole student text with all your corrections applied, keeping their ideas.
+- "corrected_text": the student's text with ONLY your corrections applied: the same sentences, ideas
+  and length. Never add sentences, never finish or extend the task, even when the text is very short
+  or off-topic (say so in "summary" and the scores instead).
 - Feedback is specific, encouraging and quotes the student's words. Write feedback in simple English.
 
 JSON:
