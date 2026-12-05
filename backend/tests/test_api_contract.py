@@ -79,6 +79,7 @@ def test_security_idempotency_and_truthful_implementation_status():
         "/auth/refresh",
         "/auth/password/forgot",
         "/auth/password/reset",
+        "/classes",
     }
     application = FastAPI()
     application.include_router(router)

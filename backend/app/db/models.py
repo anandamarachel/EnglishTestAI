@@ -10,11 +10,13 @@ from app.modules.media.models import MediaAsset
 from app.modules.practice.models import Attempt
 from app.modules.quiz.models import Answer, Question, QuestionOption
 from app.modules.reading.models import ExerciseVocabulary, ReadingAttempt, ReadingExercise
+from app.modules.school.models import SchoolClass
 from app.modules.speaking.models import ConversationMessage, ConversationSession, SpeakingExercise
 from app.modules.users.models import User
 from app.modules.writing.models import WritingAttempt, WritingExercise
 
 __all__ = [
+    "SchoolClass",
     "User",
     "AuthSession",
     "PasswordResetToken",

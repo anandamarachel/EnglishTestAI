@@ -71,6 +71,8 @@ topics and personas loaded. Your data is kept between runs.
 | `make logs` | Watch the server logs (Ctrl+C stops watching, not the server). |
 | `make status` | Show what is running. |
 | `make reset-mail` | Show the latest password-reset email (there is no real email in development). |
+| `make classes ARGS="add X-A --grade 10"` | Add a class (students must pick one when registering). `make classes` lists them; also `update` and `delete`. |
+| `make create-admin EMAIL=admin@example.test NAME="Admin Sekolah"` | Create a web admin account (asks for the password). |
 | `make reset` | **Delete all local data** and start fresh (asks for confirmation). |
 | `make` | List all commands. |
 
@@ -86,6 +88,11 @@ topics and personas loaded. Your data is kept between runs.
   so allow cleartext traffic in your debug build.
 
 ### Things to know while building the app
+
+- **Add at least one class first** (`make classes ARGS="add X-A --grade 10"`). Student
+  registration needs a `class_id` from the public `GET /classes`; teachers send none.
+- **Web admin:** create an admin with `make create-admin ...`, log in with `/auth/login`,
+  then use the `/admin/*` endpoints (students and teachers get 403).
 
 - **Try every endpoint** in Swagger UI (`/docs`): register, log in, press *Authorize* and
   paste the `access_token`. The full contract is in [docs/api/](docs/api/README.md)

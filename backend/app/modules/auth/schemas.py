@@ -1,9 +1,10 @@
 from typing import Annotated, Literal
+from uuid import UUID
 
 from email_validator import EmailNotValidError, validate_email
 from pydantic import AfterValidator, Field, StringConstraints
 
-from app.modules.users.schemas import DisplayName, StrictModel, UserOut, UserRole
+from app.modules.users.schemas import DisplayName, RegisterRole, StrictModel, UserOut
 
 
 def normalize_email(value: str) -> str:
@@ -28,7 +29,9 @@ class RegisterRequest(StrictModel):
     display_name: DisplayName
     password: Password
     password_confirmation: Password
-    user_role: UserRole
+    user_role: RegisterRole
+    # Required for students (pick from GET /classes); must be omitted for teachers.
+    class_id: UUID | None = None
 
 
 class LoginRequest(StrictModel):

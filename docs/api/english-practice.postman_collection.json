@@ -273,7 +273,7 @@
             },
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"email\": \"{{email}}\",\n  \"display_name\": \"{{display_name}}\",\n  \"password\": \"{{password}}\",\n  \"password_confirmation\": \"{{password}}\",\n  \"user_role\": \"student\"\n}",
+              "raw": "{\n  \"email\": \"{{email}}\",\n  \"display_name\": \"{{display_name}}\",\n  \"password\": \"{{password}}\",\n  \"password_confirmation\": \"{{password}}\",\n  \"user_role\": \"student\",\n  \"class_id\": \"10000000-0000-4000-8000-0000000000c1\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -312,7 +312,7 @@
                 },
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"email\": \"{{email}}\",\n  \"display_name\": \"{{display_name}}\",\n  \"password\": \"{{password}}\",\n  \"password_confirmation\": \"{{password}}\",\n  \"user_role\": \"student\"\n}",
+                  "raw": "{\n  \"email\": \"{{email}}\",\n  \"display_name\": \"{{display_name}}\",\n  \"password\": \"{{password}}\",\n  \"password_confirmation\": \"{{password}}\",\n  \"user_role\": \"student\",\n  \"class_id\": \"10000000-0000-4000-8000-0000000000c1\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -328,7 +328,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"user_id\": \"10000000-0000-4000-8000-000000000001\",\n  \"email\": \"learner@example.test\",\n  \"display_name\": \"Sample Learner\",\n  \"user_role\": \"student\",\n  \"created_at\": \"2026-11-09T08:00:00Z\"\n}",
+              "body": "{\n  \"user_id\": \"10000000-0000-4000-8000-000000000001\",\n  \"email\": \"learner@example.test\",\n  \"display_name\": \"Sample Learner\",\n  \"user_role\": \"student\",\n  \"school_class\": {\n    \"class_id\": \"10000000-0000-4000-8000-0000000000c1\",\n    \"name\": \"X-A\",\n    \"grade\": 10\n  },\n  \"created_at\": \"2026-11-09T08:00:00Z\"\n}",
               "_postman_previewlanguage": "json"
             },
             {
@@ -361,7 +361,7 @@
                 },
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"email\": \"{{email}}\",\n  \"display_name\": \"{{display_name}}\",\n  \"password\": \"{{password}}\",\n  \"password_confirmation\": \"{{password}}\",\n  \"user_role\": \"student\"\n}",
+                  "raw": "{\n  \"email\": \"{{email}}\",\n  \"display_name\": \"{{display_name}}\",\n  \"password\": \"{{password}}\",\n  \"password_confirmation\": \"{{password}}\",\n  \"user_role\": \"student\",\n  \"class_id\": \"10000000-0000-4000-8000-0000000000c1\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -410,7 +410,7 @@
                 },
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"email\": \"{{email}}\",\n  \"display_name\": \"{{display_name}}\",\n  \"password\": \"{{password}}\",\n  \"password_confirmation\": \"{{password}}\",\n  \"user_role\": \"student\"\n}",
+                  "raw": "{\n  \"email\": \"{{email}}\",\n  \"display_name\": \"{{display_name}}\",\n  \"password\": \"{{password}}\",\n  \"password_confirmation\": \"{{password}}\",\n  \"user_role\": \"student\",\n  \"class_id\": \"10000000-0000-4000-8000-0000000000c1\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -459,7 +459,7 @@
                 },
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"email\": \"{{email}}\",\n  \"display_name\": \"{{display_name}}\",\n  \"password\": \"{{password}}\",\n  \"password_confirmation\": \"{{password}}\",\n  \"user_role\": \"student\"\n}",
+                  "raw": "{\n  \"email\": \"{{email}}\",\n  \"display_name\": \"{{display_name}}\",\n  \"password\": \"{{password}}\",\n  \"password_confirmation\": \"{{password}}\",\n  \"user_role\": \"student\",\n  \"class_id\": \"10000000-0000-4000-8000-0000000000c1\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -508,7 +508,7 @@
                 },
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"email\": \"{{email}}\",\n  \"display_name\": \"{{display_name}}\",\n  \"password\": \"{{password}}\",\n  \"password_confirmation\": \"{{password}}\",\n  \"user_role\": \"student\"\n}",
+                  "raw": "{\n  \"email\": \"{{email}}\",\n  \"display_name\": \"{{display_name}}\",\n  \"password\": \"{{password}}\",\n  \"password_confirmation\": \"{{password}}\",\n  \"user_role\": \"student\",\n  \"class_id\": \"10000000-0000-4000-8000-0000000000c1\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -557,7 +557,7 @@
                 },
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"email\": \"{{email}}\",\n  \"display_name\": \"{{display_name}}\",\n  \"password\": \"{{password}}\",\n  \"password_confirmation\": \"{{password}}\",\n  \"user_role\": \"student\"\n}",
+                  "raw": "{\n  \"email\": \"{{email}}\",\n  \"display_name\": \"{{display_name}}\",\n  \"password\": \"{{password}}\",\n  \"password_confirmation\": \"{{password}}\",\n  \"user_role\": \"student\",\n  \"class_id\": \"10000000-0000-4000-8000-0000000000c1\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -606,7 +606,7 @@
                 },
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"email\": \"{{email}}\",\n  \"display_name\": \"{{display_name}}\",\n  \"password\": \"{{password}}\",\n  \"password_confirmation\": \"{{password}}\",\n  \"user_role\": \"student\"\n}",
+                  "raw": "{\n  \"email\": \"{{email}}\",\n  \"display_name\": \"{{display_name}}\",\n  \"password\": \"{{password}}\",\n  \"password_confirmation\": \"{{password}}\",\n  \"user_role\": \"student\",\n  \"class_id\": \"10000000-0000-4000-8000-0000000000c1\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -655,7 +655,7 @@
                 },
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"email\": \"{{email}}\",\n  \"display_name\": \"{{display_name}}\",\n  \"password\": \"{{password}}\",\n  \"password_confirmation\": \"{{password}}\",\n  \"user_role\": \"student\"\n}",
+                  "raw": "{\n  \"email\": \"{{email}}\",\n  \"display_name\": \"{{display_name}}\",\n  \"password\": \"{{password}}\",\n  \"password_confirmation\": \"{{password}}\",\n  \"user_role\": \"student\",\n  \"class_id\": \"10000000-0000-4000-8000-0000000000c1\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -704,7 +704,7 @@
                 },
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"email\": \"{{email}}\",\n  \"display_name\": \"{{display_name}}\",\n  \"password\": \"{{password}}\",\n  \"password_confirmation\": \"{{password}}\",\n  \"user_role\": \"student\"\n}",
+                  "raw": "{\n  \"email\": \"{{email}}\",\n  \"display_name\": \"{{display_name}}\",\n  \"password\": \"{{password}}\",\n  \"password_confirmation\": \"{{password}}\",\n  \"user_role\": \"student\",\n  \"class_id\": \"10000000-0000-4000-8000-0000000000c1\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -838,7 +838,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"access_token\": \"EXAMPLE_ACCESS_TOKEN_NOT_VALID\",\n  \"token_type\": \"bearer\",\n  \"expires_in\": 900,\n  \"refresh_token\": \"EXAMPLE_REFRESH_TOKEN_NOT_VALID\",\n  \"user\": {\n    \"user_id\": \"10000000-0000-4000-8000-000000000001\",\n    \"email\": \"learner@example.test\",\n    \"display_name\": \"Sample Learner\",\n    \"user_role\": \"student\",\n    \"created_at\": \"2026-11-09T08:00:00Z\"\n  }\n}",
+              "body": "{\n  \"access_token\": \"EXAMPLE_ACCESS_TOKEN_NOT_VALID\",\n  \"token_type\": \"bearer\",\n  \"expires_in\": 900,\n  \"refresh_token\": \"EXAMPLE_REFRESH_TOKEN_NOT_VALID\",\n  \"user\": {\n    \"user_id\": \"10000000-0000-4000-8000-000000000001\",\n    \"email\": \"learner@example.test\",\n    \"display_name\": \"Sample Learner\",\n    \"user_role\": \"student\",\n    \"school_class\": {\n      \"class_id\": \"10000000-0000-4000-8000-0000000000c1\",\n      \"name\": \"X-A\",\n      \"grade\": 10\n    },\n    \"created_at\": \"2026-11-09T08:00:00Z\"\n  }\n}",
               "_postman_previewlanguage": "json"
             },
             {
@@ -1399,7 +1399,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"access_token\": \"EXAMPLE_ACCESS_TOKEN_NOT_VALID\",\n  \"token_type\": \"bearer\",\n  \"expires_in\": 900,\n  \"refresh_token\": \"EXAMPLE_REFRESH_TOKEN_NOT_VALID\",\n  \"user\": {\n    \"user_id\": \"10000000-0000-4000-8000-000000000001\",\n    \"email\": \"learner@example.test\",\n    \"display_name\": \"Sample Learner\",\n    \"user_role\": \"student\",\n    \"created_at\": \"2026-11-09T08:00:00Z\"\n  }\n}",
+              "body": "{\n  \"access_token\": \"EXAMPLE_ACCESS_TOKEN_NOT_VALID\",\n  \"token_type\": \"bearer\",\n  \"expires_in\": 900,\n  \"refresh_token\": \"EXAMPLE_REFRESH_TOKEN_NOT_VALID\",\n  \"user\": {\n    \"user_id\": \"10000000-0000-4000-8000-000000000001\",\n    \"email\": \"learner@example.test\",\n    \"display_name\": \"Sample Learner\",\n    \"user_role\": \"student\",\n    \"school_class\": {\n      \"class_id\": \"10000000-0000-4000-8000-0000000000c1\",\n      \"name\": \"X-A\",\n      \"grade\": 10\n    },\n    \"created_at\": \"2026-11-09T08:00:00Z\"\n  }\n}",
               "_postman_previewlanguage": "json"
             },
             {
@@ -3881,7 +3881,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"user_id\": \"10000000-0000-4000-8000-000000000001\",\n  \"email\": \"learner@example.test\",\n  \"display_name\": \"Sample Learner\",\n  \"user_role\": \"student\",\n  \"created_at\": \"2026-11-09T08:00:00Z\"\n}",
+              "body": "{\n  \"user_id\": \"10000000-0000-4000-8000-000000000001\",\n  \"email\": \"learner@example.test\",\n  \"display_name\": \"Sample Learner\",\n  \"user_role\": \"student\",\n  \"school_class\": {\n    \"class_id\": \"10000000-0000-4000-8000-0000000000c1\",\n    \"name\": \"X-A\",\n    \"grade\": 10\n  },\n  \"created_at\": \"2026-11-09T08:00:00Z\"\n}",
               "_postman_previewlanguage": "json"
             },
             {
@@ -4158,7 +4158,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"user_id\": \"10000000-0000-4000-8000-000000000001\",\n  \"email\": \"learner@example.test\",\n  \"display_name\": \"Sample Learner\",\n  \"user_role\": \"student\",\n  \"created_at\": \"2026-11-09T08:00:00Z\"\n}",
+              "body": "{\n  \"user_id\": \"10000000-0000-4000-8000-000000000001\",\n  \"email\": \"learner@example.test\",\n  \"display_name\": \"Sample Learner\",\n  \"user_role\": \"student\",\n  \"school_class\": {\n    \"class_id\": \"10000000-0000-4000-8000-0000000000c1\",\n    \"name\": \"X-A\",\n    \"grade\": 10\n  },\n  \"created_at\": \"2026-11-09T08:00:00Z\"\n}",
               "_postman_previewlanguage": "json"
             },
             {
@@ -4661,7 +4661,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"user\": {\n    \"user_id\": \"10000000-0000-4000-8000-000000000001\",\n    \"email\": \"learner@example.test\",\n    \"display_name\": \"Sample Learner\",\n    \"user_role\": \"student\",\n    \"created_at\": \"2026-11-09T08:00:00Z\"\n  },\n  \"resume_attempt\": {\n    \"attempt_id\": \"10000000-0000-4000-8000-000000000003\",\n    \"exercise_id\": \"10000000-0000-4000-8000-000000000002\",\n    \"skill\": \"writing\",\n    \"title\": \"Describe your dream destination\",\n    \"attempt_number\": 1,\n    \"source_attempt_id\": null,\n    \"status\": \"in_progress\",\n    \"current_stage\": \"writing\",\n    \"revision\": 1,\n    \"last_activity_at\": \"2026-11-09T08:00:00Z\",\n    \"last_saved_at\": \"2026-11-09T08:00:00Z\",\n    \"started_at\": \"2026-11-09T08:00:00Z\",\n    \"submitted_at\": null,\n    \"completed_at\": null,\n    \"score\": null\n  },\n  \"pending_attempts\": [],\n  \"has_more_pending\": false\n}",
+              "body": "{\n  \"user\": {\n    \"user_id\": \"10000000-0000-4000-8000-000000000001\",\n    \"email\": \"learner@example.test\",\n    \"display_name\": \"Sample Learner\",\n    \"user_role\": \"student\",\n    \"school_class\": {\n      \"class_id\": \"10000000-0000-4000-8000-0000000000c1\",\n      \"name\": \"X-A\",\n      \"grade\": 10\n    },\n    \"created_at\": \"2026-11-09T08:00:00Z\"\n  },\n  \"resume_attempt\": {\n    \"attempt_id\": \"10000000-0000-4000-8000-000000000003\",\n    \"exercise_id\": \"10000000-0000-4000-8000-000000000002\",\n    \"skill\": \"writing\",\n    \"title\": \"Describe your dream destination\",\n    \"attempt_number\": 1,\n    \"source_attempt_id\": null,\n    \"status\": \"in_progress\",\n    \"current_stage\": \"writing\",\n    \"revision\": 1,\n    \"last_activity_at\": \"2026-11-09T08:00:00Z\",\n    \"last_saved_at\": \"2026-11-09T08:00:00Z\",\n    \"started_at\": \"2026-11-09T08:00:00Z\",\n    \"submitted_at\": null,\n    \"completed_at\": null,\n    \"score\": null\n  },\n  \"pending_attempts\": [],\n  \"has_more_pending\": false\n}",
               "_postman_previewlanguage": "json"
             },
             {
@@ -28842,6 +28842,3777 @@
                 "exec": [
                   "// Planned endpoints return 404 until their backend implementation is available.",
                   "pm.test('Expected success status', () => pm.expect(pm.response.code).to.be.oneOf([202]));",
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "  if (pm.response.code !== 204 && (pm.response.headers.get('Content-Type') || '').includes('application/json')) {",
+                  "    const body = pm.response.json();",
+                  "    const attempt = body.attempt || (body.attempt_id && body.revision !== undefined ? body : null);",
+                  "    if (attempt) {",
+                  "      pm.environment.set('attempt_id', attempt.attempt_id);",
+                  "      pm.environment.set('attempt_revision', String(attempt.revision));",
+                  "    }",
+                  "    if (body.attempt_revision !== undefined) pm.environment.set('attempt_revision', String(body.attempt_revision));",
+                  "    if (body.exercise_id) pm.environment.set('exercise_id', body.exercise_id);",
+                  "    const job = body.job || (body.job_id ? body : null);",
+                  "    if (job) pm.environment.set('job_id', job.job_id);",
+                  "    if (body.message) pm.environment.set('message_id', body.message.message_id);",
+                  "    if (body.media_id) pm.environment.set('media_id', body.media_id);",
+                  "  }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "School",
+      "item": [
+        {
+          "name": "[implemented] List classes",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/classes",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "classes"
+              ]
+            },
+            "description": "Implementation: **implemented**.\n\nPublic (no login): the classes students choose from when they register, ordered by grade then name. Classes are managed on the server (make prod-classes).\n\nSee openapi.json for all required fields, constraints and error responses.",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": [
+            {
+              "name": "200 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/classes",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "classes"
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nPublic (no login): the classes students choose from when they register, ordered by grade then name. Classes are managed on the server (make prod-classes).\n\nSee openapi.json for all required fields, constraints and error responses.",
+                "auth": {
+                  "type": "noauth"
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "null",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "400 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/classes",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "classes"
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nPublic (no login): the classes students choose from when they register, ordered by grade then name. Classes are managed on the server (make prod-classes).\n\nSee openapi.json for all required fields, constraints and error responses.",
+                "auth": {
+                  "type": "noauth"
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"BAD_REQUEST\",\n  \"message\": \"Malformed request.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "422 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/classes",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "classes"
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nPublic (no login): the classes students choose from when they register, ordered by grade then name. Classes are managed on the server (make prod-classes).\n\nSee openapi.json for all required fields, constraints and error responses.",
+                "auth": {
+                  "type": "noauth"
+                }
+              },
+              "status": "Unprocessable Content",
+              "code": 422,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"VALIDATION_ERROR\",\n  \"message\": \"Request validation failed.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "429 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/classes",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "classes"
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nPublic (no login): the classes students choose from when they register, ordered by grade then name. Classes are managed on the server (make prod-classes).\n\nSee openapi.json for all required fields, constraints and error responses.",
+                "auth": {
+                  "type": "noauth"
+                }
+              },
+              "status": "Too Many Requests",
+              "code": 429,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"RATE_LIMITED\",\n  \"message\": \"Too many requests.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": true,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "503 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/classes",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "classes"
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nPublic (no login): the classes students choose from when they register, ordered by grade then name. Classes are managed on the server (make prod-classes).\n\nSee openapi.json for all required fields, constraints and error responses.",
+                "auth": {
+                  "type": "noauth"
+                }
+              },
+              "status": "Service Unavailable",
+              "code": 503,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"SERVICE_UNAVAILABLE\",\n  \"message\": \"Service is temporarily unavailable.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": true,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            }
+          ],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Planned endpoints return 404 until their backend implementation is available.",
+                  "pm.test('Expected success status', () => pm.expect(pm.response.code).to.be.oneOf([200]));",
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "  if (pm.response.code !== 204 && (pm.response.headers.get('Content-Type') || '').includes('application/json')) {",
+                  "    const body = pm.response.json();",
+                  "    const attempt = body.attempt || (body.attempt_id && body.revision !== undefined ? body : null);",
+                  "    if (attempt) {",
+                  "      pm.environment.set('attempt_id', attempt.attempt_id);",
+                  "      pm.environment.set('attempt_revision', String(attempt.revision));",
+                  "    }",
+                  "    if (body.attempt_revision !== undefined) pm.environment.set('attempt_revision', String(body.attempt_revision));",
+                  "    if (body.exercise_id) pm.environment.set('exercise_id', body.exercise_id);",
+                  "    const job = body.job || (body.job_id ? body : null);",
+                  "    if (job) pm.environment.set('job_id', job.job_id);",
+                  "    if (body.message) pm.environment.set('message_id', body.message.message_id);",
+                  "    if (body.media_id) pm.environment.set('media_id', body.media_id);",
+                  "  }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Admin",
+      "item": [
+        {
+          "name": "[implemented] Get admin profile",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/admin/me",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "me"
+              ]
+            },
+            "description": "Implementation: **implemented**.\n\nProfile of the logged-in admin. Call it right after /auth/login: 403 means the account is not an admin. Admins are created only on the server (make prod-create-admin), never by registration.\n\nSee openapi.json for all required fields, constraints and error responses."
+          },
+          "response": [
+            {
+              "name": "200 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/me",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "me"
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nProfile of the logged-in admin. Call it right after /auth/login: 403 means the account is not an admin. Admins are created only on the server (make prod-create-admin), never by registration.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "OK",
+              "code": 200,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "null",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "400 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/me",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "me"
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nProfile of the logged-in admin. Call it right after /auth/login: 403 means the account is not an admin. Admins are created only on the server (make prod-create-admin), never by registration.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"BAD_REQUEST\",\n  \"message\": \"Malformed request.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "401 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/me",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "me"
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nProfile of the logged-in admin. Call it right after /auth/login: 403 means the account is not an admin. Admins are created only on the server (make prod-create-admin), never by registration.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Unauthorized",
+              "code": 401,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"UNAUTHORIZED\",\n  \"message\": \"Authentication required.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "403 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/me",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "me"
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nProfile of the logged-in admin. Call it right after /auth/login: 403 means the account is not an admin. Admins are created only on the server (make prod-create-admin), never by registration.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"FORBIDDEN\",\n  \"message\": \"Admin access only.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000017\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "404 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/me",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "me"
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nProfile of the logged-in admin. Call it right after /auth/login: 403 means the account is not an admin. Admins are created only on the server (make prod-create-admin), never by registration.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Not Found",
+              "code": 404,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"NOT_FOUND\",\n  \"message\": \"Resource not found.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "422 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/me",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "me"
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nProfile of the logged-in admin. Call it right after /auth/login: 403 means the account is not an admin. Admins are created only on the server (make prod-create-admin), never by registration.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Unprocessable Content",
+              "code": 422,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"VALIDATION_ERROR\",\n  \"message\": \"Request validation failed.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "429 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/me",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "me"
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nProfile of the logged-in admin. Call it right after /auth/login: 403 means the account is not an admin. Admins are created only on the server (make prod-create-admin), never by registration.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Too Many Requests",
+              "code": 429,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"RATE_LIMITED\",\n  \"message\": \"Too many requests.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": true,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "503 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/me",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "me"
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nProfile of the logged-in admin. Call it right after /auth/login: 403 means the account is not an admin. Admins are created only on the server (make prod-create-admin), never by registration.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Service Unavailable",
+              "code": 503,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"SERVICE_UNAVAILABLE\",\n  \"message\": \"Service is temporarily unavailable.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": true,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            }
+          ],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Planned endpoints return 404 until their backend implementation is available.",
+                  "pm.test('Expected success status', () => pm.expect(pm.response.code).to.be.oneOf([200]));",
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "  if (pm.response.code !== 204 && (pm.response.headers.get('Content-Type') || '').includes('application/json')) {",
+                  "    const body = pm.response.json();",
+                  "    const attempt = body.attempt || (body.attempt_id && body.revision !== undefined ? body : null);",
+                  "    if (attempt) {",
+                  "      pm.environment.set('attempt_id', attempt.attempt_id);",
+                  "      pm.environment.set('attempt_revision', String(attempt.revision));",
+                  "    }",
+                  "    if (body.attempt_revision !== undefined) pm.environment.set('attempt_revision', String(body.attempt_revision));",
+                  "    if (body.exercise_id) pm.environment.set('exercise_id', body.exercise_id);",
+                  "    const job = body.job || (body.job_id ? body : null);",
+                  "    if (job) pm.environment.set('job_id', job.job_id);",
+                  "    if (body.message) pm.environment.set('message_id', body.message.message_id);",
+                  "    if (body.media_id) pm.environment.set('media_id', body.media_id);",
+                  "  }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "[implemented] Get school dashboard",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/admin/dashboard",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "dashboard"
+              ]
+            },
+            "description": "Implementation: **implemented**.\n\nWhole-school summary: students (active = practised in the last 7 days), classes, average score (0-100), completed exercises and average per skill, average per grade (average of student averages), and the 10 most recent completed exercises.\n\nSee openapi.json for all required fields, constraints and error responses."
+          },
+          "response": [
+            {
+              "name": "200 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/dashboard",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "dashboard"
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nWhole-school summary: students (active = practised in the last 7 days), classes, average score (0-100), completed exercises and average per skill, average per grade (average of student averages), and the 10 most recent completed exercises.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "OK",
+              "code": 200,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "null",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "400 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/dashboard",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "dashboard"
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nWhole-school summary: students (active = practised in the last 7 days), classes, average score (0-100), completed exercises and average per skill, average per grade (average of student averages), and the 10 most recent completed exercises.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"BAD_REQUEST\",\n  \"message\": \"Malformed request.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "401 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/dashboard",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "dashboard"
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nWhole-school summary: students (active = practised in the last 7 days), classes, average score (0-100), completed exercises and average per skill, average per grade (average of student averages), and the 10 most recent completed exercises.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Unauthorized",
+              "code": 401,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"UNAUTHORIZED\",\n  \"message\": \"Authentication required.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "403 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/dashboard",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "dashboard"
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nWhole-school summary: students (active = practised in the last 7 days), classes, average score (0-100), completed exercises and average per skill, average per grade (average of student averages), and the 10 most recent completed exercises.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"FORBIDDEN\",\n  \"message\": \"Admin access only.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000017\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "404 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/dashboard",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "dashboard"
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nWhole-school summary: students (active = practised in the last 7 days), classes, average score (0-100), completed exercises and average per skill, average per grade (average of student averages), and the 10 most recent completed exercises.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Not Found",
+              "code": 404,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"NOT_FOUND\",\n  \"message\": \"Resource not found.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "422 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/dashboard",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "dashboard"
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nWhole-school summary: students (active = practised in the last 7 days), classes, average score (0-100), completed exercises and average per skill, average per grade (average of student averages), and the 10 most recent completed exercises.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Unprocessable Content",
+              "code": 422,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"VALIDATION_ERROR\",\n  \"message\": \"Request validation failed.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "429 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/dashboard",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "dashboard"
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nWhole-school summary: students (active = practised in the last 7 days), classes, average score (0-100), completed exercises and average per skill, average per grade (average of student averages), and the 10 most recent completed exercises.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Too Many Requests",
+              "code": 429,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"RATE_LIMITED\",\n  \"message\": \"Too many requests.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": true,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "503 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/dashboard",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "dashboard"
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nWhole-school summary: students (active = practised in the last 7 days), classes, average score (0-100), completed exercises and average per skill, average per grade (average of student averages), and the 10 most recent completed exercises.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Service Unavailable",
+              "code": 503,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"SERVICE_UNAVAILABLE\",\n  \"message\": \"Service is temporarily unavailable.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": true,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            }
+          ],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Planned endpoints return 404 until their backend implementation is available.",
+                  "pm.test('Expected success status', () => pm.expect(pm.response.code).to.be.oneOf([200]));",
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "  if (pm.response.code !== 204 && (pm.response.headers.get('Content-Type') || '').includes('application/json')) {",
+                  "    const body = pm.response.json();",
+                  "    const attempt = body.attempt || (body.attempt_id && body.revision !== undefined ? body : null);",
+                  "    if (attempt) {",
+                  "      pm.environment.set('attempt_id', attempt.attempt_id);",
+                  "      pm.environment.set('attempt_revision', String(attempt.revision));",
+                  "    }",
+                  "    if (body.attempt_revision !== undefined) pm.environment.set('attempt_revision', String(body.attempt_revision));",
+                  "    if (body.exercise_id) pm.environment.set('exercise_id', body.exercise_id);",
+                  "    const job = body.job || (body.job_id ? body : null);",
+                  "    if (job) pm.environment.set('job_id', job.job_id);",
+                  "    if (body.message) pm.environment.set('message_id', body.message.message_id);",
+                  "    if (body.media_id) pm.environment.set('media_id', body.media_id);",
+                  "  }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "[implemented] List students",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/admin/students",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "students"
+              ],
+              "query": [
+                {
+                  "key": "query",
+                  "value": "",
+                  "disabled": true,
+                  "description": "Part of the name or email."
+                },
+                {
+                  "key": "grade",
+                  "value": "",
+                  "disabled": true,
+                  "description": "Optional filter"
+                },
+                {
+                  "key": "class_id",
+                  "value": "",
+                  "disabled": true,
+                  "description": "Optional filter"
+                },
+                {
+                  "key": "page",
+                  "value": "1",
+                  "disabled": true,
+                  "description": "Optional filter"
+                },
+                {
+                  "key": "page_size",
+                  "value": "10",
+                  "disabled": true,
+                  "description": "Optional filter"
+                }
+              ]
+            },
+            "description": "Implementation: **implemented**.\n\nStudents ordered by name, with page-number pagination. query matches part of the name or email (case-insensitive; % and _ are literal). grade and class_id filter.\n\nSee openapi.json for all required fields, constraints and error responses."
+          },
+          "response": [
+            {
+              "name": "200 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students"
+                  ],
+                  "query": [
+                    {
+                      "key": "query",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Part of the name or email."
+                    },
+                    {
+                      "key": "grade",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    },
+                    {
+                      "key": "class_id",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    },
+                    {
+                      "key": "page",
+                      "value": "1",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    },
+                    {
+                      "key": "page_size",
+                      "value": "10",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nStudents ordered by name, with page-number pagination. query matches part of the name or email (case-insensitive; % and _ are literal). grade and class_id filter.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "OK",
+              "code": 200,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "null",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "400 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students"
+                  ],
+                  "query": [
+                    {
+                      "key": "query",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Part of the name or email."
+                    },
+                    {
+                      "key": "grade",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    },
+                    {
+                      "key": "class_id",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    },
+                    {
+                      "key": "page",
+                      "value": "1",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    },
+                    {
+                      "key": "page_size",
+                      "value": "10",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nStudents ordered by name, with page-number pagination. query matches part of the name or email (case-insensitive; % and _ are literal). grade and class_id filter.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"BAD_REQUEST\",\n  \"message\": \"Malformed request.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "401 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students"
+                  ],
+                  "query": [
+                    {
+                      "key": "query",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Part of the name or email."
+                    },
+                    {
+                      "key": "grade",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    },
+                    {
+                      "key": "class_id",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    },
+                    {
+                      "key": "page",
+                      "value": "1",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    },
+                    {
+                      "key": "page_size",
+                      "value": "10",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nStudents ordered by name, with page-number pagination. query matches part of the name or email (case-insensitive; % and _ are literal). grade and class_id filter.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Unauthorized",
+              "code": 401,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"UNAUTHORIZED\",\n  \"message\": \"Authentication required.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "403 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students"
+                  ],
+                  "query": [
+                    {
+                      "key": "query",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Part of the name or email."
+                    },
+                    {
+                      "key": "grade",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    },
+                    {
+                      "key": "class_id",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    },
+                    {
+                      "key": "page",
+                      "value": "1",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    },
+                    {
+                      "key": "page_size",
+                      "value": "10",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nStudents ordered by name, with page-number pagination. query matches part of the name or email (case-insensitive; % and _ are literal). grade and class_id filter.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"FORBIDDEN\",\n  \"message\": \"Admin access only.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000017\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "404 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students"
+                  ],
+                  "query": [
+                    {
+                      "key": "query",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Part of the name or email."
+                    },
+                    {
+                      "key": "grade",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    },
+                    {
+                      "key": "class_id",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    },
+                    {
+                      "key": "page",
+                      "value": "1",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    },
+                    {
+                      "key": "page_size",
+                      "value": "10",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nStudents ordered by name, with page-number pagination. query matches part of the name or email (case-insensitive; % and _ are literal). grade and class_id filter.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Not Found",
+              "code": 404,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"NOT_FOUND\",\n  \"message\": \"Resource not found.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "422 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students"
+                  ],
+                  "query": [
+                    {
+                      "key": "query",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Part of the name or email."
+                    },
+                    {
+                      "key": "grade",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    },
+                    {
+                      "key": "class_id",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    },
+                    {
+                      "key": "page",
+                      "value": "1",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    },
+                    {
+                      "key": "page_size",
+                      "value": "10",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nStudents ordered by name, with page-number pagination. query matches part of the name or email (case-insensitive; % and _ are literal). grade and class_id filter.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Unprocessable Content",
+              "code": 422,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"VALIDATION_ERROR\",\n  \"message\": \"Request validation failed.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "429 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students"
+                  ],
+                  "query": [
+                    {
+                      "key": "query",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Part of the name or email."
+                    },
+                    {
+                      "key": "grade",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    },
+                    {
+                      "key": "class_id",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    },
+                    {
+                      "key": "page",
+                      "value": "1",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    },
+                    {
+                      "key": "page_size",
+                      "value": "10",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nStudents ordered by name, with page-number pagination. query matches part of the name or email (case-insensitive; % and _ are literal). grade and class_id filter.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Too Many Requests",
+              "code": 429,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"RATE_LIMITED\",\n  \"message\": \"Too many requests.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": true,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "503 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students"
+                  ],
+                  "query": [
+                    {
+                      "key": "query",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Part of the name or email."
+                    },
+                    {
+                      "key": "grade",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    },
+                    {
+                      "key": "class_id",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    },
+                    {
+                      "key": "page",
+                      "value": "1",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    },
+                    {
+                      "key": "page_size",
+                      "value": "10",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nStudents ordered by name, with page-number pagination. query matches part of the name or email (case-insensitive; % and _ are literal). grade and class_id filter.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Service Unavailable",
+              "code": 503,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"SERVICE_UNAVAILABLE\",\n  \"message\": \"Service is temporarily unavailable.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": true,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            }
+          ],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Planned endpoints return 404 until their backend implementation is available.",
+                  "pm.test('Expected success status', () => pm.expect(pm.response.code).to.be.oneOf([200]));",
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "  if (pm.response.code !== 204 && (pm.response.headers.get('Content-Type') || '').includes('application/json')) {",
+                  "    const body = pm.response.json();",
+                  "    const attempt = body.attempt || (body.attempt_id && body.revision !== undefined ? body : null);",
+                  "    if (attempt) {",
+                  "      pm.environment.set('attempt_id', attempt.attempt_id);",
+                  "      pm.environment.set('attempt_revision', String(attempt.revision));",
+                  "    }",
+                  "    if (body.attempt_revision !== undefined) pm.environment.set('attempt_revision', String(body.attempt_revision));",
+                  "    if (body.exercise_id) pm.environment.set('exercise_id', body.exercise_id);",
+                  "    const job = body.job || (body.job_id ? body : null);",
+                  "    if (job) pm.environment.set('job_id', job.job_id);",
+                  "    if (body.message) pm.environment.set('message_id', body.message.message_id);",
+                  "    if (body.media_id) pm.environment.set('media_id', body.media_id);",
+                  "  }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "[implemented] Get student detail",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/admin/students/:student_id",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "students",
+                ":student_id"
+              ],
+              "variable": [
+                {
+                  "key": "student_id",
+                  "value": "{{student_id}}"
+                }
+              ]
+            },
+            "description": "Implementation: **implemented**.\n\nOne student's summary, learning time (each attempt counts from start to submission, at most 60 minutes), average per skill and completed exercises, newest first.\n\nSee openapi.json for all required fields, constraints and error responses."
+          },
+          "response": [
+            {
+              "name": "200 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nOne student's summary, learning time (each attempt counts from start to submission, at most 60 minutes), average per skill and completed exercises, newest first.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "OK",
+              "code": 200,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "null",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "400 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nOne student's summary, learning time (each attempt counts from start to submission, at most 60 minutes), average per skill and completed exercises, newest first.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"BAD_REQUEST\",\n  \"message\": \"Malformed request.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "401 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nOne student's summary, learning time (each attempt counts from start to submission, at most 60 minutes), average per skill and completed exercises, newest first.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Unauthorized",
+              "code": 401,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"UNAUTHORIZED\",\n  \"message\": \"Authentication required.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "403 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nOne student's summary, learning time (each attempt counts from start to submission, at most 60 minutes), average per skill and completed exercises, newest first.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"FORBIDDEN\",\n  \"message\": \"Admin access only.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000017\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "404 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nOne student's summary, learning time (each attempt counts from start to submission, at most 60 minutes), average per skill and completed exercises, newest first.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Not Found",
+              "code": 404,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"NOT_FOUND\",\n  \"message\": \"Resource not found.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "422 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nOne student's summary, learning time (each attempt counts from start to submission, at most 60 minutes), average per skill and completed exercises, newest first.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Unprocessable Content",
+              "code": 422,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"VALIDATION_ERROR\",\n  \"message\": \"Request validation failed.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "429 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nOne student's summary, learning time (each attempt counts from start to submission, at most 60 minutes), average per skill and completed exercises, newest first.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Too Many Requests",
+              "code": 429,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"RATE_LIMITED\",\n  \"message\": \"Too many requests.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": true,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "503 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nOne student's summary, learning time (each attempt counts from start to submission, at most 60 minutes), average per skill and completed exercises, newest first.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Service Unavailable",
+              "code": 503,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"SERVICE_UNAVAILABLE\",\n  \"message\": \"Service is temporarily unavailable.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": true,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            }
+          ],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Planned endpoints return 404 until their backend implementation is available.",
+                  "pm.test('Expected success status', () => pm.expect(pm.response.code).to.be.oneOf([200]));",
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "  if (pm.response.code !== 204 && (pm.response.headers.get('Content-Type') || '').includes('application/json')) {",
+                  "    const body = pm.response.json();",
+                  "    const attempt = body.attempt || (body.attempt_id && body.revision !== undefined ? body : null);",
+                  "    if (attempt) {",
+                  "      pm.environment.set('attempt_id', attempt.attempt_id);",
+                  "      pm.environment.set('attempt_revision', String(attempt.revision));",
+                  "    }",
+                  "    if (body.attempt_revision !== undefined) pm.environment.set('attempt_revision', String(body.attempt_revision));",
+                  "    if (body.exercise_id) pm.environment.set('exercise_id', body.exercise_id);",
+                  "    const job = body.job || (body.job_id ? body : null);",
+                  "    if (job) pm.environment.set('job_id', job.job_id);",
+                  "    if (body.message) pm.environment.set('message_id', body.message.message_id);",
+                  "    if (body.media_id) pm.environment.set('media_id', body.media_id);",
+                  "  }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "[implemented] Move or deactivate a student",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/admin/students/:student_id",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "students",
+                ":student_id"
+              ],
+              "variable": [
+                {
+                  "key": "student_id",
+                  "value": "{{student_id}}"
+                }
+              ]
+            },
+            "description": "Implementation: **implemented**.\n\nMove a student to another class and/or deactivate or reactivate the account. Deactivated students are logged out at once and cannot log in. Students only.\n\nSee openapi.json for all required fields, constraints and error responses.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"class_id\": \"10000000-0000-4000-8000-0000000000c2\",\n  \"account_status\": \"active\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": [
+            {
+              "name": "200 — default",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nMove a student to another class and/or deactivate or reactivate the account. Deactivated students are logged out at once and cannot log in. Students only.\n\nSee openapi.json for all required fields, constraints and error responses.",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"class_id\": \"10000000-0000-4000-8000-0000000000c2\",\n  \"account_status\": \"active\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "null",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "400 — default",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nMove a student to another class and/or deactivate or reactivate the account. Deactivated students are logged out at once and cannot log in. Students only.\n\nSee openapi.json for all required fields, constraints and error responses.",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"class_id\": \"10000000-0000-4000-8000-0000000000c2\",\n  \"account_status\": \"active\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"BAD_REQUEST\",\n  \"message\": \"Malformed request.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "401 — default",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nMove a student to another class and/or deactivate or reactivate the account. Deactivated students are logged out at once and cannot log in. Students only.\n\nSee openapi.json for all required fields, constraints and error responses.",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"class_id\": \"10000000-0000-4000-8000-0000000000c2\",\n  \"account_status\": \"active\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "Unauthorized",
+              "code": 401,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"UNAUTHORIZED\",\n  \"message\": \"Authentication required.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "403 — default",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nMove a student to another class and/or deactivate or reactivate the account. Deactivated students are logged out at once and cannot log in. Students only.\n\nSee openapi.json for all required fields, constraints and error responses.",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"class_id\": \"10000000-0000-4000-8000-0000000000c2\",\n  \"account_status\": \"active\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"FORBIDDEN\",\n  \"message\": \"Admin access only.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000017\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "404 — default",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nMove a student to another class and/or deactivate or reactivate the account. Deactivated students are logged out at once and cannot log in. Students only.\n\nSee openapi.json for all required fields, constraints and error responses.",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"class_id\": \"10000000-0000-4000-8000-0000000000c2\",\n  \"account_status\": \"active\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"NOT_FOUND\",\n  \"message\": \"Resource not found.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "409 — default",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nMove a student to another class and/or deactivate or reactivate the account. Deactivated students are logged out at once and cannot log in. Students only.\n\nSee openapi.json for all required fields, constraints and error responses.",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"class_id\": \"10000000-0000-4000-8000-0000000000c2\",\n  \"account_status\": \"active\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "Conflict",
+              "code": 409,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"STATE_CONFLICT\",\n  \"message\": \"Operation is not allowed in the current state.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "409 — revision",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nMove a student to another class and/or deactivate or reactivate the account. Deactivated students are logged out at once and cannot log in. Students only.\n\nSee openapi.json for all required fields, constraints and error responses.",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"class_id\": \"10000000-0000-4000-8000-0000000000c2\",\n  \"account_status\": \"active\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "Conflict",
+              "code": 409,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"REVISION_CONFLICT\",\n  \"message\": \"Reload the latest draft before saving.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": [],\n  \"current_revision\": 3\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "409 — idempotency",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nMove a student to another class and/or deactivate or reactivate the account. Deactivated students are logged out at once and cannot log in. Students only.\n\nSee openapi.json for all required fields, constraints and error responses.",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"class_id\": \"10000000-0000-4000-8000-0000000000c2\",\n  \"account_status\": \"active\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "Conflict",
+              "code": 409,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"IDEMPOTENCY_CONFLICT\",\n  \"message\": \"Key was already used for different input.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "413 — default",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nMove a student to another class and/or deactivate or reactivate the account. Deactivated students are logged out at once and cannot log in. Students only.\n\nSee openapi.json for all required fields, constraints and error responses.",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"class_id\": \"10000000-0000-4000-8000-0000000000c2\",\n  \"account_status\": \"active\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "Content Too Large",
+              "code": 413,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"CAPACITY_EXCEEDED\",\n  \"message\": \"Request exceeds processing capacity; preserve the draft.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "422 — default",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nMove a student to another class and/or deactivate or reactivate the account. Deactivated students are logged out at once and cannot log in. Students only.\n\nSee openapi.json for all required fields, constraints and error responses.",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"class_id\": \"10000000-0000-4000-8000-0000000000c2\",\n  \"account_status\": \"active\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "Unprocessable Content",
+              "code": 422,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"VALIDATION_ERROR\",\n  \"message\": \"Request validation failed.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "429 — default",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nMove a student to another class and/or deactivate or reactivate the account. Deactivated students are logged out at once and cannot log in. Students only.\n\nSee openapi.json for all required fields, constraints and error responses.",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"class_id\": \"10000000-0000-4000-8000-0000000000c2\",\n  \"account_status\": \"active\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "Too Many Requests",
+              "code": 429,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"RATE_LIMITED\",\n  \"message\": \"Too many requests.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": true,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "503 — default",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nMove a student to another class and/or deactivate or reactivate the account. Deactivated students are logged out at once and cannot log in. Students only.\n\nSee openapi.json for all required fields, constraints and error responses.",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"class_id\": \"10000000-0000-4000-8000-0000000000c2\",\n  \"account_status\": \"active\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "Service Unavailable",
+              "code": 503,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"SERVICE_UNAVAILABLE\",\n  \"message\": \"Service is temporarily unavailable.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": true,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            }
+          ],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Planned endpoints return 404 until their backend implementation is available.",
+                  "pm.test('Expected success status', () => pm.expect(pm.response.code).to.be.oneOf([200]));",
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "  if (pm.response.code !== 204 && (pm.response.headers.get('Content-Type') || '').includes('application/json')) {",
+                  "    const body = pm.response.json();",
+                  "    const attempt = body.attempt || (body.attempt_id && body.revision !== undefined ? body : null);",
+                  "    if (attempt) {",
+                  "      pm.environment.set('attempt_id', attempt.attempt_id);",
+                  "      pm.environment.set('attempt_revision', String(attempt.revision));",
+                  "    }",
+                  "    if (body.attempt_revision !== undefined) pm.environment.set('attempt_revision', String(body.attempt_revision));",
+                  "    if (body.exercise_id) pm.environment.set('exercise_id', body.exercise_id);",
+                  "    const job = body.job || (body.job_id ? body : null);",
+                  "    if (job) pm.environment.set('job_id', job.job_id);",
+                  "    if (body.message) pm.environment.set('message_id', body.message.message_id);",
+                  "    if (body.media_id) pm.environment.set('media_id', body.media_id);",
+                  "  }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "[implemented] Get a student's completed exercise",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/admin/students/:student_id/attempts/:attempt_id",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "students",
+                ":student_id",
+                "attempts",
+                ":attempt_id"
+              ],
+              "variable": [
+                {
+                  "key": "student_id",
+                  "value": "{{student_id}}"
+                },
+                {
+                  "key": "attempt_id",
+                  "value": "{{attempt_id}}"
+                }
+              ]
+            },
+            "description": "Implementation: **implemented**.\n\nA completed exercise exactly as the student sees it (exercise, text or answers, AI evaluation), plus answer keys for quizzes, the Listening transcript and the Speaking conversation. Voice recordings are never shared (audio is null). 404 when the attempt does not belong to the student or is not completed.\n\nSee openapi.json for all required fields, constraints and error responses."
+          },
+          "response": [
+            {
+              "name": "200 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id/attempts/:attempt_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id",
+                    "attempts",
+                    ":attempt_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    },
+                    {
+                      "key": "attempt_id",
+                      "value": "{{attempt_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nA completed exercise exactly as the student sees it (exercise, text or answers, AI evaluation), plus answer keys for quizzes, the Listening transcript and the Speaking conversation. Voice recordings are never shared (audio is null). 404 when the attempt does not belong to the student or is not completed.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "OK",
+              "code": 200,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "null",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "400 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id/attempts/:attempt_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id",
+                    "attempts",
+                    ":attempt_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    },
+                    {
+                      "key": "attempt_id",
+                      "value": "{{attempt_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nA completed exercise exactly as the student sees it (exercise, text or answers, AI evaluation), plus answer keys for quizzes, the Listening transcript and the Speaking conversation. Voice recordings are never shared (audio is null). 404 when the attempt does not belong to the student or is not completed.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"BAD_REQUEST\",\n  \"message\": \"Malformed request.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "401 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id/attempts/:attempt_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id",
+                    "attempts",
+                    ":attempt_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    },
+                    {
+                      "key": "attempt_id",
+                      "value": "{{attempt_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nA completed exercise exactly as the student sees it (exercise, text or answers, AI evaluation), plus answer keys for quizzes, the Listening transcript and the Speaking conversation. Voice recordings are never shared (audio is null). 404 when the attempt does not belong to the student or is not completed.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Unauthorized",
+              "code": 401,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"UNAUTHORIZED\",\n  \"message\": \"Authentication required.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "403 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id/attempts/:attempt_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id",
+                    "attempts",
+                    ":attempt_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    },
+                    {
+                      "key": "attempt_id",
+                      "value": "{{attempt_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nA completed exercise exactly as the student sees it (exercise, text or answers, AI evaluation), plus answer keys for quizzes, the Listening transcript and the Speaking conversation. Voice recordings are never shared (audio is null). 404 when the attempt does not belong to the student or is not completed.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"FORBIDDEN\",\n  \"message\": \"Admin access only.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000017\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "404 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id/attempts/:attempt_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id",
+                    "attempts",
+                    ":attempt_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    },
+                    {
+                      "key": "attempt_id",
+                      "value": "{{attempt_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nA completed exercise exactly as the student sees it (exercise, text or answers, AI evaluation), plus answer keys for quizzes, the Listening transcript and the Speaking conversation. Voice recordings are never shared (audio is null). 404 when the attempt does not belong to the student or is not completed.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Not Found",
+              "code": 404,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"NOT_FOUND\",\n  \"message\": \"Resource not found.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "422 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id/attempts/:attempt_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id",
+                    "attempts",
+                    ":attempt_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    },
+                    {
+                      "key": "attempt_id",
+                      "value": "{{attempt_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nA completed exercise exactly as the student sees it (exercise, text or answers, AI evaluation), plus answer keys for quizzes, the Listening transcript and the Speaking conversation. Voice recordings are never shared (audio is null). 404 when the attempt does not belong to the student or is not completed.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Unprocessable Content",
+              "code": 422,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"VALIDATION_ERROR\",\n  \"message\": \"Request validation failed.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "429 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id/attempts/:attempt_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id",
+                    "attempts",
+                    ":attempt_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    },
+                    {
+                      "key": "attempt_id",
+                      "value": "{{attempt_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nA completed exercise exactly as the student sees it (exercise, text or answers, AI evaluation), plus answer keys for quizzes, the Listening transcript and the Speaking conversation. Voice recordings are never shared (audio is null). 404 when the attempt does not belong to the student or is not completed.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Too Many Requests",
+              "code": 429,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"RATE_LIMITED\",\n  \"message\": \"Too many requests.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": true,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "503 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/students/:student_id/attempts/:attempt_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "students",
+                    ":student_id",
+                    "attempts",
+                    ":attempt_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "student_id",
+                      "value": "{{student_id}}"
+                    },
+                    {
+                      "key": "attempt_id",
+                      "value": "{{attempt_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nA completed exercise exactly as the student sees it (exercise, text or answers, AI evaluation), plus answer keys for quizzes, the Listening transcript and the Speaking conversation. Voice recordings are never shared (audio is null). 404 when the attempt does not belong to the student or is not completed.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Service Unavailable",
+              "code": 503,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"SERVICE_UNAVAILABLE\",\n  \"message\": \"Service is temporarily unavailable.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": true,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            }
+          ],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Planned endpoints return 404 until their backend implementation is available.",
+                  "pm.test('Expected success status', () => pm.expect(pm.response.code).to.be.oneOf([200]));",
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "  if (pm.response.code !== 204 && (pm.response.headers.get('Content-Type') || '').includes('application/json')) {",
+                  "    const body = pm.response.json();",
+                  "    const attempt = body.attempt || (body.attempt_id && body.revision !== undefined ? body : null);",
+                  "    if (attempt) {",
+                  "      pm.environment.set('attempt_id', attempt.attempt_id);",
+                  "      pm.environment.set('attempt_revision', String(attempt.revision));",
+                  "    }",
+                  "    if (body.attempt_revision !== undefined) pm.environment.set('attempt_revision', String(body.attempt_revision));",
+                  "    if (body.exercise_id) pm.environment.set('exercise_id', body.exercise_id);",
+                  "    const job = body.job || (body.job_id ? body : null);",
+                  "    if (job) pm.environment.set('job_id', job.job_id);",
+                  "    if (body.message) pm.environment.set('message_id', body.message.message_id);",
+                  "    if (body.media_id) pm.environment.set('media_id', body.media_id);",
+                  "  }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "[implemented] List classes",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/admin/classes",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "classes"
+              ],
+              "query": [
+                {
+                  "key": "grade",
+                  "value": "",
+                  "disabled": true,
+                  "description": "Optional filter"
+                }
+              ]
+            },
+            "description": "Implementation: **implemented**.\n\nClasses (optionally of one grade) with student counts, active students, average score and per-skill results.\n\nSee openapi.json for all required fields, constraints and error responses."
+          },
+          "response": [
+            {
+              "name": "200 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/classes",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "classes"
+                  ],
+                  "query": [
+                    {
+                      "key": "grade",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nClasses (optionally of one grade) with student counts, active students, average score and per-skill results.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "OK",
+              "code": 200,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "null",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "400 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/classes",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "classes"
+                  ],
+                  "query": [
+                    {
+                      "key": "grade",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nClasses (optionally of one grade) with student counts, active students, average score and per-skill results.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"BAD_REQUEST\",\n  \"message\": \"Malformed request.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "401 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/classes",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "classes"
+                  ],
+                  "query": [
+                    {
+                      "key": "grade",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nClasses (optionally of one grade) with student counts, active students, average score and per-skill results.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Unauthorized",
+              "code": 401,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"UNAUTHORIZED\",\n  \"message\": \"Authentication required.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "403 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/classes",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "classes"
+                  ],
+                  "query": [
+                    {
+                      "key": "grade",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nClasses (optionally of one grade) with student counts, active students, average score and per-skill results.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"FORBIDDEN\",\n  \"message\": \"Admin access only.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000017\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "404 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/classes",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "classes"
+                  ],
+                  "query": [
+                    {
+                      "key": "grade",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nClasses (optionally of one grade) with student counts, active students, average score and per-skill results.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Not Found",
+              "code": 404,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"NOT_FOUND\",\n  \"message\": \"Resource not found.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "422 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/classes",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "classes"
+                  ],
+                  "query": [
+                    {
+                      "key": "grade",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nClasses (optionally of one grade) with student counts, active students, average score and per-skill results.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Unprocessable Content",
+              "code": 422,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"VALIDATION_ERROR\",\n  \"message\": \"Request validation failed.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "429 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/classes",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "classes"
+                  ],
+                  "query": [
+                    {
+                      "key": "grade",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nClasses (optionally of one grade) with student counts, active students, average score and per-skill results.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Too Many Requests",
+              "code": 429,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"RATE_LIMITED\",\n  \"message\": \"Too many requests.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": true,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "503 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/classes",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "classes"
+                  ],
+                  "query": [
+                    {
+                      "key": "grade",
+                      "value": "",
+                      "disabled": true,
+                      "description": "Optional filter"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nClasses (optionally of one grade) with student counts, active students, average score and per-skill results.\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Service Unavailable",
+              "code": 503,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"SERVICE_UNAVAILABLE\",\n  \"message\": \"Service is temporarily unavailable.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": true,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            }
+          ],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Planned endpoints return 404 until their backend implementation is available.",
+                  "pm.test('Expected success status', () => pm.expect(pm.response.code).to.be.oneOf([200]));",
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "  if (pm.response.code !== 204 && (pm.response.headers.get('Content-Type') || '').includes('application/json')) {",
+                  "    const body = pm.response.json();",
+                  "    const attempt = body.attempt || (body.attempt_id && body.revision !== undefined ? body : null);",
+                  "    if (attempt) {",
+                  "      pm.environment.set('attempt_id', attempt.attempt_id);",
+                  "      pm.environment.set('attempt_revision', String(attempt.revision));",
+                  "    }",
+                  "    if (body.attempt_revision !== undefined) pm.environment.set('attempt_revision', String(body.attempt_revision));",
+                  "    if (body.exercise_id) pm.environment.set('exercise_id', body.exercise_id);",
+                  "    const job = body.job || (body.job_id ? body : null);",
+                  "    if (job) pm.environment.set('job_id', job.job_id);",
+                  "    if (body.message) pm.environment.set('message_id', body.message.message_id);",
+                  "    if (body.media_id) pm.environment.set('media_id', body.media_id);",
+                  "  }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "[implemented] Get class",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/admin/classes/:class_id",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "admin",
+                "classes",
+                ":class_id"
+              ],
+              "variable": [
+                {
+                  "key": "class_id",
+                  "value": "{{class_id}}"
+                }
+              ]
+            },
+            "description": "Implementation: **implemented**.\n\nOne class's summary. Its students: GET /admin/students?class_id=...\n\nSee openapi.json for all required fields, constraints and error responses."
+          },
+          "response": [
+            {
+              "name": "200 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/classes/:class_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "classes",
+                    ":class_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "class_id",
+                      "value": "{{class_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nOne class's summary. Its students: GET /admin/students?class_id=...\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "OK",
+              "code": 200,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "null",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "400 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/classes/:class_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "classes",
+                    ":class_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "class_id",
+                      "value": "{{class_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nOne class's summary. Its students: GET /admin/students?class_id=...\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"BAD_REQUEST\",\n  \"message\": \"Malformed request.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "401 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/classes/:class_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "classes",
+                    ":class_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "class_id",
+                      "value": "{{class_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nOne class's summary. Its students: GET /admin/students?class_id=...\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Unauthorized",
+              "code": 401,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"UNAUTHORIZED\",\n  \"message\": \"Authentication required.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "403 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/classes/:class_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "classes",
+                    ":class_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "class_id",
+                      "value": "{{class_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nOne class's summary. Its students: GET /admin/students?class_id=...\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"FORBIDDEN\",\n  \"message\": \"Admin access only.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000017\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "404 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/classes/:class_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "classes",
+                    ":class_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "class_id",
+                      "value": "{{class_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nOne class's summary. Its students: GET /admin/students?class_id=...\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Not Found",
+              "code": 404,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"NOT_FOUND\",\n  \"message\": \"Resource not found.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "422 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/classes/:class_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "classes",
+                    ":class_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "class_id",
+                      "value": "{{class_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nOne class's summary. Its students: GET /admin/students?class_id=...\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Unprocessable Content",
+              "code": 422,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"VALIDATION_ERROR\",\n  \"message\": \"Request validation failed.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": false,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "429 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/classes/:class_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "classes",
+                    ":class_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "class_id",
+                      "value": "{{class_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nOne class's summary. Its students: GET /admin/students?class_id=...\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Too Many Requests",
+              "code": 429,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"RATE_LIMITED\",\n  \"message\": \"Too many requests.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": true,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            },
+            {
+              "name": "503 — default",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/admin/classes/:class_id",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "admin",
+                    "classes",
+                    ":class_id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "class_id",
+                      "value": "{{class_id}}"
+                    }
+                  ]
+                },
+                "description": "Implementation: **implemented**.\n\nOne class's summary. Its students: GET /admin/students?class_id=...\n\nSee openapi.json for all required fields, constraints and error responses."
+              },
+              "status": "Service Unavailable",
+              "code": 503,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"code\": \"SERVICE_UNAVAILABLE\",\n  \"message\": \"Service is temporarily unavailable.\",\n  \"request_id\": \"10000000-0000-4000-8000-000000000016\",\n  \"retryable\": true,\n  \"details\": []\n}",
+              "_postman_previewlanguage": "json"
+            }
+          ],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Planned endpoints return 404 until their backend implementation is available.",
+                  "pm.test('Expected success status', () => pm.expect(pm.response.code).to.be.oneOf([200]));",
                   "if (pm.response.code >= 200 && pm.response.code < 300) {",
                   "  if (pm.response.code !== 204 && (pm.response.headers.get('Content-Type') || '').includes('application/json')) {",
                   "    const body = pm.response.json();",
