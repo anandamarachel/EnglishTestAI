@@ -129,7 +129,7 @@ class _StudentsTabState extends ConsumerState<_StudentsTab> {
               SizedBox(
                 width: 340,
                 child: SearchField(
-                  hint: 'Search by student name or ID…',
+                  hint: 'Search by student name or email…',
                   onChanged: (v) => setState(() {
                     _query = v;
                     _page = 1;
@@ -170,7 +170,8 @@ class _StudentsTabState extends ConsumerState<_StudentsTab> {
   }
 }
 
-/// Student Name, Student ID, Grade, Class, Average Score, Action (PM plan 3.C.1).
+/// Student Name (with email), Grade, Class, Average Score, Action (PM plan 3.C.1;
+/// the school has no student ID numbers in this system).
 class StudentTable extends StatelessWidget {
   const StudentTable({super.key, required this.students});
   final List<StudentSummary> students;
@@ -178,22 +179,20 @@ class StudentTable extends StatelessWidget {
   @override
   Widget build(BuildContext context) => AdminTable(
         columns: const [
-          AdminColumn('Student Name', flex: 4),
-          AdminColumn('Student ID', flex: 2),
+          AdminColumn('Student Name', flex: 6),
           AdminColumn('Grade', flex: 1),
           AdminColumn('Class', flex: 1),
           AdminColumn('Average Score', flex: 2),
           AdminColumn('Action', flex: 2, alignEnd: true),
         ],
-        emptyText: 'No students found. Try another name, ID or grade.',
+        emptyText: 'No students found. Try another name, email or grade.',
         onRowTap: (i) => context.go('/students/${students[i].id}'),
         rows: [
           for (final s in students)
             [
               StudentNameCell(student: s),
-              Text(s.studentNumber, style: AdminText.body(size: 13, color: AdminColors.textSecondary)),
-              Text('${s.grade}', style: AdminText.body(size: 13.5)),
-              Pill(s.className),
+              Text(s.gradeLabel, style: AdminText.body(size: 13.5)),
+              Pill(s.classLabel),
               ScoreChip(s.averageScore),
               ViewDetailsLink(onTap: () => context.go('/students/${s.id}')),
             ],

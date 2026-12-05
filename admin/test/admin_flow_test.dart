@@ -71,7 +71,7 @@ void main() {
     expect(find.text(first.name), findsWidgets);
     expect(find.textContaining('Showing 1–10 of'), findsOneWidget);
 
-    await tester.enterText(find.byType(TextField).first, first.studentNumber);
+    await tester.enterText(find.byType(TextField).first, first.email);
     await tester.pumpAndSettle();
     expect(find.textContaining('of 1 students'), findsOneWidget);
 
@@ -79,7 +79,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Module Performance'), findsOneWidget);
     expect(find.text('Learning History'), findsOneWidget);
-    expect(find.text(first.studentNumber), findsOneWidget);
+    expect(find.textContaining(first.email), findsWidgets);
 
     final detail = await repo.student(first.id);
     final writing = detail.history.where((r) => r.skill.name == 'writing').toList();

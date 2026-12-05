@@ -5,22 +5,37 @@ direktori siswa dan kelas, performa per modul, riwayat latihan, dan hasil evalua
 Perencanaan halaman mengikuti dokumen PM "Perencanaan Web Admin – English Day";
 tampilan mengacu ke referensi Stitch (warna `#1D4ED8`, font Plus Jakarta Sans + Inter).
 
-> **Status: slicing UI dengan data demo.** Backend belum punya endpoint admin, jadi
-> semua angka berasal dari `DemoAdminRepository` (±500 siswa, 12 kelas, data tetap
-> setiap kali dijalankan). Lihat [Menyambungkan ke backend](#menyambungkan-ke-backend).
+> **Status: tersambung ke backend** (`/auth/login` + endpoint `/admin/*`). Data demo
+> (`DemoAdminRepository`, ±500 siswa, 12 kelas) masih bisa dipakai dengan `DEMO=true`.
 
 ## Menjalankan
 
 Butuh Flutter 3.41.x (sama dengan aplikasi siswa).
 
-```bash
-cd admin
-flutter pub get
-flutter run -d chrome
-```
+1. Jalankan backend (`cd backend && make start`) dan izinkan web admin di
+   `backend/.env`: tambahkan `"http://localhost:5001"` ke `CORS_ORIGINS`, lalu `make restart`.
+2. Buat kelas dan akun admin (sekali saja; password ditanya di terminal):
 
-Login demo (juga tertulis di halaman login saat mode debug):
-**admin@sman10gowa.sch.id** / **admin123**
+   ```bash
+   cd backend
+   make classes ARGS="add X-A --grade 10"
+   make create-admin EMAIL=admin@sman10gowa.sch.id NAME="Admin Sekolah"
+   ```
+
+3. Jalankan web admin:
+
+   ```bash
+   cd admin
+   cp .env.example .env        # API_BASE_URL sudah mengarah ke backend lokal
+   flutter pub get
+   flutter run -d chrome --web-port 5001 --dart-define-from-file=.env
+   ```
+
+Tanpa backend: `flutter run -d chrome --dart-define=DEMO=true`, login demo
+**admin@sman10gowa.sch.id** / **admin123** (tertulis di halaman login saat mode debug).
+
+Akun siswa atau guru tidak bisa masuk ("This account is not an admin"). Sesi disimpan di
+tab browser (sessionStorage): reload tetap masuk, menutup tab berarti keluar.
 
 ## Halaman
 
@@ -66,26 +81,33 @@ dan ganti satu baris di `adminRepositoryProvider`. Tidak ada halaman yang perlu 
 
 ## Menyambungkan ke backend
 
-Yang perlu disiapkan tim backend sebelum web admin bisa memakai data asli:
+`ApiAdminRepository` (`lib/data/api_admin_repository.dart`) memakai endpoint ini
+(kontrak lengkap: `docs/api/openapi.json`, tag **Admin**):
 
-1. **Peran admin.** Akun admin dibuat oleh sekolah/backend, tidak bisa didaftar sendiri
-   (saat ini peran "teacher" dipilih sendiri saat register dan tidak memberi akses apa pun).
-2. **Data sekolah pada siswa.** Nomor induk (Student ID), grade, dan kelas. Backend saat
-   ini hanya menyimpan nama, email, dan peran.
-3. **Endpoint admin** (hanya untuk peran admin), kira-kira:
-   - `GET /admin/dashboard` – total siswa, siswa aktif, jumlah kelas, rata-rata skor,
-     aktivitas per modul, rata-rata per grade, aktivitas terbaru
-   - `GET /admin/students?query=&grade=&class_id=&page=` – daftar siswa + rata-rata skor
-   - `GET /admin/classes?grade=` dan `GET /admin/classes/{id}`
-   - `GET /admin/students/{id}` – ringkasan, skor per modul, riwayat latihan
-   - `GET /admin/students/{id}/attempts/{attempt_id}` – isi latihan + evaluasi AI
-4. **Skala skor yang sama.** Web admin memakai 0–100. Writing/Speaking dari backend
-   berskala band 0–9, Reading/Listening berupa jumlah benar, jadi perlu dinormalkan.
-5. **Learning Time.** Perlu dicatat (mis. lama setiap attempt); saat ini belum ada.
+| Halaman | Endpoint |
+|---|---|
+| Login | `POST /auth/login`, lalu `GET /admin/me` (403 = bukan admin) |
+| Dashboard | `GET /admin/dashboard` |
+| Students | `GET /admin/students?query=&grade=&class_id=&page=&page_size=` |
+| Classes / detail kelas | `GET /admin/classes?grade=`, `GET /admin/classes/{id}` |
+| Student Detail | `GET /admin/students/{id}` |
+| Exercise Detail | `GET /admin/students/{id}/attempts/{attempt_id}` |
+
+- **Tidak ada Student ID (NIS).** Siswa dikenali dari nama, email, dan kelas; pencarian
+  mencocokkan nama atau email. Kelas dipilih siswa saat mendaftar di aplikasi.
+- **Skor 0–100** untuk semua modul (band Writing/Speaking dan nilai kuis dinormalkan
+  backend). Speaking tanpa band keseluruhan memakai rata-rata kriteria yang dinilai.
+- **Active** = berlatih dalam 7 hari terakhir. **Learning Time** = waktu mulai sampai
+  submit tiap latihan, maksimal 60 menit per latihan.
+- Rekaman suara siswa tidak pernah dikirim ke web admin; Speaking menampilkan transkrip.
+- Access token diperbarui otomatis (`/auth/refresh`); jika sesi berakhir, kembali ke login.
 
 ## Test
 
 ```bash
 flutter analyze
-flutter test    # data demo + alur login, dashboard, students, classes, logout
+flutter test    # data demo, alur halaman, dan ApiAdminRepository terhadap respons asli backend
 ```
+
+`test/fixtures/*.json` adalah respons asli `/admin/*` (database test, AI pengganti).
+Jika bentuk respons backend berubah, rekam ulang dan jalankan test lagi.

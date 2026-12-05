@@ -40,7 +40,7 @@ class _ClassDetailScreenState extends ConsumerState<ClassDetailScreen> {
             children: [
               PageHeader(
                 title: 'Class ${c.name}',
-                subtitle: 'Homeroom teacher: ${c.homeroom}',
+                subtitle: c.homeroom == null ? null : 'Homeroom teacher: ${c.homeroom}',
                 trailing: Wrap(spacing: 8, children: [
                   Pill('Grade ${c.grade}', icon: Icons.school_outlined),
                   Pill('${c.studentCount} students', icon: Icons.groups_outlined),
@@ -124,8 +124,7 @@ class _ClassDetailScreenState extends ConsumerState<ClassDetailScreen> {
                   children: [
                     AdminTable(
                       columns: const [
-                        AdminColumn('Student Name', flex: 4),
-                        AdminColumn('Student ID', flex: 2),
+                        AdminColumn('Student Name', flex: 6),
                         AdminColumn('Average Score', flex: 2),
                         AdminColumn('Completed', flex: 2),
                         AdminColumn('Last Active', flex: 2),
@@ -137,8 +136,6 @@ class _ClassDetailScreenState extends ConsumerState<ClassDetailScreen> {
                         for (final s in result.items)
                           [
                             StudentNameCell(student: s),
-                            Text(s.studentNumber,
-                                style: AdminText.body(size: 13, color: AdminColors.textSecondary)),
                             ScoreChip(s.averageScore),
                             Text('${s.completedExercises} ${s.completedExercises == 1 ? 'exercise' : 'exercises'}',
                                 style: AdminText.body(size: 13)),

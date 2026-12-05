@@ -77,7 +77,7 @@ class _Header extends StatelessWidget {
               children: [
                 Text(d.record.title, style: AdminText.headline(size: 24)),
                 SkillBadge(d.record.skill),
-                Pill('Grade ${d.student.grade}', color: AdminColors.textSecondary,
+                Pill('Grade ${d.student.gradeLabel}', color: AdminColors.textSecondary,
                     background: AdminColors.divider),
               ],
             ),
@@ -87,9 +87,9 @@ class _Header extends StatelessWidget {
               runSpacing: 6,
               children: [
                 _Meta(Icons.person_outline_rounded,
-                    '${d.student.name} (${d.student.studentNumber})',
+                    '${d.student.name} (${d.student.email})',
                     onTap: () => context.go('/students/${d.student.id}')),
-                _Meta(Icons.class_outlined, 'Class ${d.student.className}'),
+                _Meta(Icons.class_outlined, 'Class ${d.student.classLabel}'),
                 _Meta(Icons.event_rounded, 'Submitted ${formatDateTime(d.record.completedAt)}'),
               ],
             ),

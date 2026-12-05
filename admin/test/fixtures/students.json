@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "student_id": "142ee34c-6e0f-4509-bb09-3e2c09192345",
+      "name": "Andi Pratama",
+      "email": "b19f1c64-86ad-49dc-871f-4ca1d96b1ffa@example.test",
+      "grade": 11,
+      "class_id": "c51fc009-f924-4cde-a0ff-1d651e52c8cd",
+      "class_name": "T11-b7e99a40",
+      "average_score": 77.8,
+      "completed_exercises": 4,
+      "active": true,
+      "last_active_at": "2026-12-05T09:32:51.619431Z",
+      "account_status": "active"
+    }
+  ],
+  "page": 1,
+  "page_size": 10,
+  "total": 1
+}

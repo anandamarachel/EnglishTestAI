@@ -73,11 +73,12 @@ class _InfoCard extends StatelessWidget {
                       spacing: 10,
                       children: [
                         Text(s.name, style: AdminText.headline(size: 24)),
-                        Pill(s.studentNumber),
+                        if (!s.accountActive)
+                          const Pill('Deactivated', color: AdminColors.danger),
                       ],
                     ),
                     const SizedBox(height: 6),
-                    Text('Grade ${s.grade}  •  Class ${s.className}  •  ${s.email}',
+                    Text('Grade ${s.gradeLabel}  •  Class ${s.classLabel}  •  ${s.email}',
                         style: AdminText.small),
                   ],
                 ),

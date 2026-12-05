@@ -1,0 +1,327 @@
+{
+  "total_students": 69,
+  "active_students": 41,
+  "total_classes": 2,
+  "average_score": 70.9,
+  "modules": [
+    {
+      "skill": "writing",
+      "average_score": 51.4,
+      "completed_exercises": 8
+    },
+    {
+      "skill": "reading",
+      "average_score": 76.7,
+      "completed_exercises": 3
+    },
+    {
+      "skill": "listening",
+      "average_score": 95.8,
+      "completed_exercises": 8
+    },
+    {
+      "skill": "speaking",
+      "average_score": 58.9,
+      "completed_exercises": 5
+    }
+  ],
+  "grades": [
+    {
+      "grade": 10,
+      "average_score": 69.6,
+      "student_count": 68,
+      "class_count": 1
+    },
+    {
+      "grade": 11,
+      "average_score": 77.8,
+      "student_count": 1,
+      "class_count": 1
+    },
+    {
+      "grade": 12,
+      "average_score": null,
+      "student_count": 0,
+      "class_count": 0
+    }
+  ],
+  "recent": [
+    {
+      "student": {
+        "student_id": "142ee34c-6e0f-4509-bb09-3e2c09192345",
+        "name": "Andi Pratama",
+        "email": "b19f1c64-86ad-49dc-871f-4ca1d96b1ffa@example.test",
+        "grade": 11,
+        "class_id": "c51fc009-f924-4cde-a0ff-1d651e52c8cd",
+        "class_name": "T11-b7e99a40",
+        "average_score": 77.8,
+        "completed_exercises": 4,
+        "active": true,
+        "last_active_at": "2026-12-05T09:32:51.619431Z",
+        "account_status": "active"
+      },
+      "record": {
+        "attempt_id": "fa9f03e6-723b-41a1-9a4c-811d5189750d",
+        "exercise_id": "e6cc1ccc-3b73-4e02-ace1-0842a444a90b",
+        "skill": "listening",
+        "title": "A conversation about Sekolah",
+        "topic": "Sekolah",
+        "completed_at": "2026-12-05T09:32:51.619431Z",
+        "score": 100.0,
+        "raw_score": {
+          "value": 100.0,
+          "max": 100.0
+        }
+      }
+    },
+    {
+      "student": {
+        "student_id": "142ee34c-6e0f-4509-bb09-3e2c09192345",
+        "name": "Andi Pratama",
+        "email": "b19f1c64-86ad-49dc-871f-4ca1d96b1ffa@example.test",
+        "grade": 11,
+        "class_id": "c51fc009-f924-4cde-a0ff-1d651e52c8cd",
+        "class_name": "T11-b7e99a40",
+        "average_score": 77.8,
+        "completed_exercises": 4,
+        "active": true,
+        "last_active_at": "2026-12-05T09:32:51.619431Z",
+        "account_status": "active"
+      },
+      "record": {
+        "attempt_id": "cbd9968c-f5c6-4918-89b4-dd2e282a6d0e",
+        "exercise_id": "1aca3d97-1e2f-43ea-821a-0431eaafaf93",
+        "skill": "speaking",
+        "title": "Talk about Weekend plans with Airport Officer",
+        "topic": "Weekend plans",
+        "completed_at": "2026-12-05T09:32:51.245864Z",
+        "score": 50.0,
+        "raw_score": null
+      }
+    },
+    {
+      "student": {
+        "student_id": "142ee34c-6e0f-4509-bb09-3e2c09192345",
+        "name": "Andi Pratama",
+        "email": "b19f1c64-86ad-49dc-871f-4ca1d96b1ffa@example.test",
+        "grade": 11,
+        "class_id": "c51fc009-f924-4cde-a0ff-1d651e52c8cd",
+        "class_name": "T11-b7e99a40",
+        "average_score": 77.8,
+        "completed_exercises": 4,
+        "active": true,
+        "last_active_at": "2026-12-05T09:32:51.619431Z",
+        "account_status": "active"
+      },
+      "record": {
+        "attempt_id": "01b25553-7214-4600-a2e9-5110ed560a2a",
+        "exercise_id": "23a0c462-2a9b-4dc9-8d8d-6bdbeff689f2",
+        "skill": "reading",
+        "title": "A day of Budaya",
+        "topic": "Budaya",
+        "completed_at": "2026-12-05T09:32:50.617808Z",
+        "score": 100.0,
+        "raw_score": {
+          "value": 100.0,
+          "max": 100.0
+        }
+      }
+    },
+    {
+      "student": {
+        "student_id": "142ee34c-6e0f-4509-bb09-3e2c09192345",
+        "name": "Andi Pratama",
+        "email": "b19f1c64-86ad-49dc-871f-4ca1d96b1ffa@example.test",
+        "grade": 11,
+        "class_id": "c51fc009-f924-4cde-a0ff-1d651e52c8cd",
+        "class_name": "T11-b7e99a40",
+        "average_score": 77.8,
+        "completed_exercises": 4,
+        "active": true,
+        "last_active_at": "2026-12-05T09:32:51.619431Z",
+        "account_status": "active"
+      },
+      "record": {
+        "attempt_id": "ae3b041f-cfdb-4680-b889-88e5490c9f0e",
+        "exercise_id": "17505fab-916d-4cf0-a62a-c8516306d54e",
+        "skill": "writing",
+        "title": "Writing about My school",
+        "topic": "My school",
+        "completed_at": "2026-12-05T09:32:50.012760Z",
+        "score": 61.1,
+        "raw_score": {
+          "value": 5.5,
+          "max": 9.0
+        }
+      }
+    },
+    {
+      "student": {
+        "student_id": "4dc385d6-c979-49eb-baae-407ffb934369",
+        "name": "Rina Amelia",
+        "email": "d4def636-0a6f-4a22-a577-54f8c0c99e18@example.test",
+        "grade": 10,
+        "class_id": "fd19f77f-cecd-4b12-b1f2-b3aae8e4291d",
+        "class_name": "Test X-T",
+        "average_score": 55.6,
+        "completed_exercises": 1,
+        "active": true,
+        "last_active_at": "2026-12-05T08:56:04.508805Z",
+        "account_status": "active"
+      },
+      "record": {
+        "attempt_id": "9c30dfea-bdfd-4482-a6bf-d147845da8f2",
+        "exercise_id": "28b74c3e-619c-4dfb-8155-12dd5922c621",
+        "skill": "writing",
+        "title": "Writing about My school",
+        "topic": "My school",
+        "completed_at": "2026-12-05T08:56:04.508805Z",
+        "score": 55.6,
+        "raw_score": {
+          "value": 5.0,
+          "max": 9.0
+        }
+      }
+    },
+    {
+      "student": {
+        "student_id": "3e1df0c3-10d6-408f-87f0-86ea127b021b",
+        "name": "Rina Amelia",
+        "email": "e36c4cea-decd-4d40-aefd-88741dcd4b79@example.test",
+        "grade": 10,
+        "class_id": "fd19f77f-cecd-4b12-b1f2-b3aae8e4291d",
+        "class_name": "Test X-T",
+        "average_score": 44.4,
+        "completed_exercises": 1,
+        "active": true,
+        "last_active_at": "2026-12-05T08:56:03.771217Z",
+        "account_status": "active"
+      },
+      "record": {
+        "attempt_id": "3a02b362-0a8c-4fb1-9ffe-958ade29c0c1",
+        "exercise_id": "c662525d-3ee6-4cd4-89bf-263f24536148",
+        "skill": "writing",
+        "title": "Writing about My school",
+        "topic": "My school",
+        "completed_at": "2026-12-05T08:56:03.771217Z",
+        "score": 44.4,
+        "raw_score": {
+          "value": 4.0,
+          "max": 9.0
+        }
+      }
+    },
+    {
+      "student": {
+        "student_id": "fd2fd0aa-15b6-44a8-9ab2-0235f773edef",
+        "name": "Rina Amelia",
+        "email": "1eb56229-8579-4392-89d4-e9df5f5301d8@example.test",
+        "grade": 10,
+        "class_id": "fd19f77f-cecd-4b12-b1f2-b3aae8e4291d",
+        "class_name": "Test X-T",
+        "average_score": 44.4,
+        "completed_exercises": 1,
+        "active": true,
+        "last_active_at": "2026-12-05T08:56:03.176273Z",
+        "account_status": "active"
+      },
+      "record": {
+        "attempt_id": "a57da3e5-739e-47a1-ac1a-2c951f9069b7",
+        "exercise_id": "8121c866-94ca-4acf-9807-47d7a3b03cd6",
+        "skill": "writing",
+        "title": "Writing about My school",
+        "topic": "My school",
+        "completed_at": "2026-12-05T08:56:03.176273Z",
+        "score": 44.4,
+        "raw_score": {
+          "value": 4.0,
+          "max": 9.0
+        }
+      }
+    },
+    {
+      "student": {
+        "student_id": "3ed9a9cb-6f84-47c2-b9ca-ae0b84281e29",
+        "name": "Rina Amelia",
+        "email": "82042918-697b-43a2-8ee0-ccb573b3b6ec@example.test",
+        "grade": 10,
+        "class_id": "fd19f77f-cecd-4b12-b1f2-b3aae8e4291d",
+        "class_name": "Test X-T",
+        "average_score": 55.6,
+        "completed_exercises": 1,
+        "active": true,
+        "last_active_at": "2026-12-05T08:56:02.234651Z",
+        "account_status": "active"
+      },
+      "record": {
+        "attempt_id": "823cbb65-c3b8-46c1-8b4f-d7a9d19a6178",
+        "exercise_id": "167bad9b-11a3-49ad-a0de-bfb98a30f45a",
+        "skill": "writing",
+        "title": "Writing about My school",
+        "topic": "My school",
+        "completed_at": "2026-12-05T08:56:02.234651Z",
+        "score": 55.6,
+        "raw_score": {
+          "value": 5.0,
+          "max": 9.0
+        }
+      }
+    },
+    {
+      "student": {
+        "student_id": "3db3aa0e-feaf-4909-830a-d8d394a471d7",
+        "name": "Rina Amelia",
+        "email": "9e73b6ed-e1f4-4270-87da-03a278d71f71@example.test",
+        "grade": 10,
+        "class_id": "fd19f77f-cecd-4b12-b1f2-b3aae8e4291d",
+        "class_name": "Test X-T",
+        "average_score": 44.4,
+        "completed_exercises": 1,
+        "active": true,
+        "last_active_at": "2026-12-05T08:56:00.802639Z",
+        "account_status": "active"
+      },
+      "record": {
+        "attempt_id": "63315924-48b4-4319-a0d0-d6cdecb01c9c",
+        "exercise_id": "43eabfd5-adc8-4736-bef7-2121f8de95c5",
+        "skill": "writing",
+        "title": "Writing about My school",
+        "topic": "My school",
+        "completed_at": "2026-12-05T08:56:00.733314Z",
+        "score": 44.4,
+        "raw_score": {
+          "value": 4.0,
+          "max": 9.0
+        }
+      }
+    },
+    {
+      "student": {
+        "student_id": "89b60c39-6ece-48fe-8032-5dd5c0f6bea3",
+        "name": "Rina Amelia",
+        "email": "e0e2dabf-6ac6-4a4d-9dcd-5bc5cacf44f4@example.test",
+        "grade": 10,
+        "class_id": "fd19f77f-cecd-4b12-b1f2-b3aae8e4291d",
+        "class_name": "Test X-T",
+        "average_score": 44.4,
+        "completed_exercises": 1,
+        "active": true,
+        "last_active_at": "2026-12-05T08:56:00.092020Z",
+        "account_status": "active"
+      },
+      "record": {
+        "attempt_id": "c1f2c20d-a731-45e9-bb22-e7f11bc82d96",
+        "exercise_id": "22923cbe-ca24-4113-b032-3bfb564b051b",
+        "skill": "writing",
+        "title": "Writing about My school",
+        "topic": "My school",
+        "completed_at": "2026-12-05T08:56:00.092020Z",
+        "score": 44.4,
+        "raw_score": {
+          "value": 4.0,
+          "max": 9.0
+        }
+      }
+    }
+  ]
+}

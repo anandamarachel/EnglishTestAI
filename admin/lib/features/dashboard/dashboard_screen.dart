@@ -95,7 +95,7 @@ class _Stats extends StatelessWidget {
         unit: '/ 100',
         icon: Icons.insights_rounded,
         caption: 'Across all 4 modules',
-        progress: data.averageScore / 100,
+        progress: (data.averageScore ?? 0) / 100,
       ),
     ]);
   }
@@ -242,7 +242,7 @@ class _GradeBar extends StatelessWidget {
             const SizedBox(height: 6),
             Container(
               width: 44,
-              height: maxBar * grade.average / 100,
+              height: maxBar * (grade.average ?? 0) / 100,
               decoration: BoxDecoration(
                 color: _colors[shade % _colors.length],
                 borderRadius: const BorderRadius.vertical(top: Radius.circular(8)),
