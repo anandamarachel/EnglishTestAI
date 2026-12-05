@@ -3,8 +3,18 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'package:english_day/dev/dummy_data.dart';
 import 'package:english_day/features/auth/application/session_controller.dart';
+import 'package:english_day/features/auth/data/auth_repository.dart';
+import 'package:english_day/features/auth/data/school_class.dart';
 import 'package:english_day/features/auth/data/user.dart';
 import 'package:english_day/features/dashboard/data/dashboard.dart';
+
+/// Demo classes for the register screen in the gallery.
+const demoClasses = [
+  SchoolClass(id: '00000000-0000-4000-8000-0000000000a1', name: 'X-A', grade: 10),
+  SchoolClass(id: '00000000-0000-4000-8000-0000000000a2', name: 'X-B', grade: 10),
+  SchoolClass(id: '00000000-0000-4000-8000-0000000000b1', name: 'XI-A', grade: 11),
+  SchoolClass(id: '00000000-0000-4000-8000-0000000000c1', name: 'XII-A', grade: 12),
+];
 
 /// Demo account shown in the design gallery (never sent to the server).
 final demoUser = User(
@@ -13,6 +23,7 @@ final demoUser = User(
   displayName: DummyUser.name,
   role: 'student',
   createdAt: DateTime.utc(2026, 11, 9),
+  schoolClass: demoClasses.first,
 );
 
 DashboardData demoDashboard({required bool withResume}) => DashboardData(
@@ -48,6 +59,7 @@ class DemoScope extends StatelessWidget {
         sessionControllerProvider.overrideWith(_DemoSession.new),
         currentUserProvider.overrideWithValue(demoUser),
         dashboardProvider.overrideWith((ref) async => demoDashboard(withResume: withResume)),
+        classesProvider.overrideWith((ref) async => demoClasses),
       ],
       child: child,
     );

@@ -24,11 +24,11 @@ void main() {
     expect((await again.students()).items.first.name, (await repo.students()).items.first.name);
   });
 
-  test('search by name or student ID, filter by grade, paginate', () async {
+  test('search by name or email, filter by grade, paginate', () async {
     final first = (await repo.students()).items.first;
 
-    final byId = await repo.students(query: first.studentNumber.toLowerCase());
-    expect(byId.items.map((s) => s.id), contains(first.id));
+    final byEmail = await repo.students(query: first.email.toUpperCase());
+    expect(byEmail.items.map((s) => s.id), [first.id]);
 
     final byName = await repo.students(query: first.name.split(' ').first);
     expect(byName.items.every((s) => s.name.contains(first.name.split(' ').first)), isTrue);

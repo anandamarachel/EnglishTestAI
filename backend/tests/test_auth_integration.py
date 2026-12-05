@@ -53,6 +53,32 @@ def sql(engine, statement: str, **params):
         return connection.execute(text(statement), params)
 
 
+TEST_CLASS = "Test X-T"
+
+
+def class_for_tests() -> str:
+    """A class for test students (registration requires one). Not cached: the migration
+    round-trip test recreates the table."""
+    engine = create_engine(make_settings().database_url, hide_parameters=True)
+    try:
+        with engine.begin() as connection:
+            connection.execute(
+                text(
+                    "INSERT INTO school_classes (name, grade) VALUES (:name, 10)"
+                    " ON CONFLICT (name) DO NOTHING"
+                ),
+                {"name": TEST_CLASS},
+            )
+            return str(
+                connection.execute(
+                    text("SELECT class_id FROM school_classes WHERE name = :name"),
+                    {"name": TEST_CLASS},
+                ).scalar_one()
+            )
+    finally:
+        engine.dispose()
+
+
 def register(client, email: str | None = None, **changes):
     email = email or f"{uuid4()}@example.test"
     payload = {
@@ -63,6 +89,8 @@ def register(client, email: str | None = None, **changes):
         "user_role": "student",
         **changes,
     }
+    if payload["user_role"] == "student" and "class_id" not in payload:
+        payload["class_id"] = class_for_tests()
     return client.post("/api/v1/auth/register", json=payload)
 
 
@@ -84,7 +112,15 @@ def test_full_session_lifecycle(client, engine) -> None:
     created = register(client, email, display_name="  Rina Amelia  ", user_role="teacher")
     assert created.status_code == 201
     user = created.json()
-    assert set(user) == {"user_id", "email", "display_name", "user_role", "created_at"}
+    assert set(user) == {
+        "user_id",
+        "email",
+        "display_name",
+        "user_role",
+        "school_class",
+        "created_at",
+    }
+    assert user["school_class"] is None
     assert user["email"] == email.strip().lower()
     assert user["display_name"] == "Rina Amelia"
     assert user["user_role"] == "teacher"
@@ -275,6 +311,7 @@ def test_concurrent_registration_creates_one_account(client, engine) -> None:
         "password": PASSWORD,
         "password_confirmation": PASSWORD,
         "user_role": "student",
+        "class_id": class_for_tests(),
     }
     responses = asyncio.run(
         _concurrently([lambda http: http.post("/api/v1/auth/register", json=payload)] * 6)

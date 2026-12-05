@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:english_day/core/network/api_client.dart';
 import 'package:english_day/core/network/providers.dart';
 import 'package:english_day/core/storage/token_storage.dart';
+import 'package:english_day/features/auth/data/school_class.dart';
 import 'package:english_day/features/auth/data/user.dart';
 
 /// Account endpoints (`/auth/*`, `/users/me`).
@@ -34,6 +35,7 @@ class AuthRepository {
     required String password,
     required String passwordConfirmation,
     required String role,
+    String? classId,
   }) async {
     final body = await _api.post('/auth/register', auth: false, data: {
       'display_name': displayName.trim(),
@@ -41,8 +43,18 @@ class AuthRepository {
       'password': password,
       'password_confirmation': passwordConfirmation,
       'user_role': role,
+      // Students must choose a class; teachers must not send one.
+      if (classId != null) 'class_id': classId,
     }) as Map<String, dynamic>;
     return User.fromJson(body);
+  }
+
+  /// `GET /classes` (public): the classes a student can choose when registering.
+  Future<List<SchoolClass>> classes() async {
+    final body = await _api.get('/classes', auth: false) as Map<String, dynamic>;
+    return [
+      for (final item in body['items'] as List) SchoolClass.fromJson(item as Map<String, dynamic>)
+    ];
   }
 
   Future<User> me() async =>
@@ -101,3 +113,7 @@ class AuthRepository {
 
 final authRepositoryProvider =
     Provider<AuthRepository>((ref) => AuthRepository(ref.watch(apiClientProvider)));
+
+/// Classes for the register screen, ordered by grade then name (as the server sends them).
+final classesProvider = FutureProvider.autoDispose<List<SchoolClass>>(
+    (ref) => ref.watch(authRepositoryProvider).classes());

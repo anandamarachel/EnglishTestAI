@@ -1,0 +1,47 @@
+# Production overlay for a single server (e.g. an Azure VM). Use it on top of compose.yaml:
+#   docker compose -f compose.yaml -f deploy/compose.prod.yaml --profile full up -d --build --wait
+# (make prod-start does this). Only Caddy is reachable from the internet; it serves HTTPS
+# and forwards to the API on the private Docker network.
+
+services:
+  db:
+    # No host port: only the API, worker and migrations (same Docker network) reach it.
+    ports: !reset []
+
+  api:
+    ports: !reset []
+    # Caddy is the only client of the API, so trusting its X-Forwarded-For is safe and gives
+    # rate limiting the real student address instead of Caddy's.
+    command:
+      - uvicorn
+      - app.main:app
+      - --host=0.0.0.0
+      - --port=8000
+      - --no-access-log
+      - --proxy-headers
+      - --forwarded-allow-ips=*
+
+  caddy:
+    image: caddy:2.10.2-alpine
+    profiles: ["full"]
+    environment:
+      DOMAIN: ${DOMAIN:?Set DOMAIN in .env}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      # Web admin build, uploaded from a developer computer (deploy/build-admin-web.sh).
+      - ./admin-web:/srv/admin:ro
+      # HTTPS certificates; keep this volume so Let's Encrypt is not asked again.
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  caddy_data:
+  caddy_config:

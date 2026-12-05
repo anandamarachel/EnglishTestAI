@@ -20,6 +20,9 @@ build/
 backend/storage/
 # Local password-reset outbox and other runtime files
 var/
+backups/
+# Web admin build uploaded to the server (backend/admin-web)
+admin-web/
 
 # ===== Frontend (Flutter) =====
 # Miscellaneous

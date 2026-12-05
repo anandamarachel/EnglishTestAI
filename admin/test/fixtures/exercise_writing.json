@@ -1,0 +1,166 @@
+{
+  "student": {
+    "student_id": "142ee34c-6e0f-4509-bb09-3e2c09192345",
+    "name": "Andi Pratama",
+    "email": "b19f1c64-86ad-49dc-871f-4ca1d96b1ffa@example.test",
+    "grade": 11,
+    "class_id": "c51fc009-f924-4cde-a0ff-1d651e52c8cd",
+    "class_name": "T11-b7e99a40",
+    "average_score": 77.8,
+    "completed_exercises": 4,
+    "active": true,
+    "last_active_at": "2026-12-05T09:32:51.619431Z",
+    "account_status": "active"
+  },
+  "record": {
+    "attempt_id": "ae3b041f-cfdb-4680-b889-88e5490c9f0e",
+    "exercise_id": "17505fab-916d-4cf0-a62a-c8516306d54e",
+    "skill": "writing",
+    "title": "Writing about My school",
+    "topic": "My school",
+    "completed_at": "2026-12-05T09:32:50.012760Z",
+    "score": 61.1,
+    "raw_score": {
+      "value": 5.5,
+      "max": 9.0
+    }
+  },
+  "time_spent_seconds": 0,
+  "attempt": {
+    "attempt": {
+      "attempt_id": "ae3b041f-cfdb-4680-b889-88e5490c9f0e",
+      "exercise_id": "17505fab-916d-4cf0-a62a-c8516306d54e",
+      "skill": "writing",
+      "title": "Writing about My school",
+      "attempt_number": 1,
+      "source_attempt_id": null,
+      "status": "completed",
+      "current_stage": "results",
+      "revision": 3,
+      "last_activity_at": "2026-12-05T09:32:50.012760Z",
+      "last_saved_at": "2026-12-05T09:32:49.912139Z",
+      "started_at": "2026-12-05T09:32:49.884855Z",
+      "submitted_at": "2026-12-05T09:32:49.931480Z",
+      "completed_at": "2026-12-05T09:32:50.012760Z",
+      "score": {
+        "value": 5.5,
+        "max": 9.0
+      }
+    },
+    "exercise": {
+      "exercise_id": "17505fab-916d-4cf0-a62a-c8516306d54e",
+      "difficulty": "intermediate",
+      "content_cefr_level": "B1",
+      "topic": {
+        "mode": "custom",
+        "topic_id": null,
+        "name": "My school"
+      },
+      "title": "Writing about My school",
+      "instructions": "Write a short paragraph in English about My school. Describe a personal experience, explain why it matters to you, and give at least one example.",
+      "generation_status": "ready",
+      "created_at": "2026-12-05T09:32:49.776178Z",
+      "skill": "writing",
+      "content": {
+        "target_word_count": null,
+        "rubric_version": "writing-ielts-practice-v1"
+      },
+      "questions": []
+    },
+    "draft": {
+      "skill": "writing",
+      "response_text": "Yesterday i go to school with my friend and we was late. 🌍 We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. "
+    },
+    "answers": [],
+    "conversation": null,
+    "active_jobs": [],
+    "evaluation": {
+      "evaluation_id": "b9fe5cd0-931f-4039-bfd9-f02551c3b500",
+      "attempt_id": "ae3b041f-cfdb-4680-b889-88e5490c9f0e",
+      "status": "completed",
+      "overall_score": 5.5,
+      "max_score": 9.0,
+      "rubric_version": "writing-ielts-practice-v1",
+      "summary": "Development engine check: 3 point(s) to improve in 813 words.",
+      "corrected_text": "Yesterday I went to school with my friend and we were late. 🌍 We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. We learn a lot. ",
+      "feedback_payload": {
+        "schema_version": 1,
+        "corrections": [
+          {
+            "correction_id": "c1",
+            "start": 10,
+            "end": 11,
+            "original": "i",
+            "replacement": "I",
+            "category": "spelling",
+            "title": "Capital I",
+            "explanation": "The pronoun 'I' is always written as a capital letter.",
+            "example": "My friend and I went home."
+          },
+          {
+            "correction_id": "c2",
+            "start": 12,
+            "end": 14,
+            "original": "go",
+            "replacement": "went",
+            "category": "grammar",
+            "title": "Past tense",
+            "explanation": "Words like 'yesterday' show the past, so the verb should be in the past tense.",
+            "example": "Last week, she went to the library."
+          },
+          {
+            "correction_id": "c3",
+            "start": 47,
+            "end": 50,
+            "original": "was",
+            "replacement": "were",
+            "category": "grammar",
+            "title": "Subject-verb agreement",
+            "explanation": "Use 'were' with we, you and they.",
+            "example": "We were late for class."
+          }
+        ],
+        "limitations": [
+          "Practice band estimate for learning only; not an official IELTS score.",
+          "Generated by the development stand-in engine: corrections and scores are illustrative only, not a real assessment."
+        ]
+      },
+      "criteria": [
+        {
+          "criterion_code": "task_response",
+          "assessment_status": "assessed",
+          "score": 5.5,
+          "max_score": 9.0,
+          "feedback": "Task Response: illustrative feedback from the development engine."
+        },
+        {
+          "criterion_code": "coherence_cohesion",
+          "assessment_status": "assessed",
+          "score": 6.0,
+          "max_score": 9.0,
+          "feedback": "Coherence and Cohesion: illustrative feedback from the development engine."
+        },
+        {
+          "criterion_code": "lexical_resource",
+          "assessment_status": "assessed",
+          "score": 5.0,
+          "max_score": 9.0,
+          "feedback": "Lexical Resource: illustrative feedback from the development engine."
+        },
+        {
+          "criterion_code": "grammatical_range_accuracy",
+          "assessment_status": "assessed",
+          "score": 5.5,
+          "max_score": 9.0,
+          "feedback": "Grammatical Range and Accuracy: illustrative feedback from the development engine."
+        }
+      ],
+      "quiz_summary": null,
+      "created_at": "2026-12-05T09:32:49.931480Z",
+      "completed_at": "2026-12-05T09:32:50.012760Z"
+    }
+  },
+  "answer_feedback": [],
+  "transcript": null,
+  "messages": []
+}

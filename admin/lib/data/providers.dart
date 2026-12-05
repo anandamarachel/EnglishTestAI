@@ -4,13 +4,22 @@ import 'package:english_day_admin/data/admin_repository.dart';
 import 'package:english_day_admin/data/demo_admin_repository.dart';
 import 'package:english_day_admin/data/models.dart';
 
-/// Swap this for the API implementation once the backend has admin endpoints.
+/// Demo data by default (tests); main.dart overrides it with [ApiAdminRepository]
+/// unless the app is built with --dart-define=DEMO=true.
 final adminRepositoryProvider = Provider<AdminRepository>((ref) => DemoAdminRepository());
+
+/// The admin restored from the browser tab's session before the app started.
+final initialAdminProvider = Provider<AdminUser?>((ref) => null);
 
 /// The signed-in admin, or null (the router then shows the login page).
 class AdminSession extends Notifier<AdminUser?> {
   @override
-  AdminUser? build() => null;
+  AdminUser? build() {
+    // Session ended while browsing (expired, logged out elsewhere): back to login.
+    final expired = ref.watch(adminRepositoryProvider).sessionExpired.listen((_) => state = null);
+    ref.onDispose(expired.cancel);
+    return ref.read(initialAdminProvider);
+  }
 
   Future<void> login({required String email, required String password}) async {
     state = await ref.read(adminRepositoryProvider).login(email: email, password: password);

@@ -1,0 +1,425 @@
+{
+  "student": {
+    "student_id": "142ee34c-6e0f-4509-bb09-3e2c09192345",
+    "name": "Andi Pratama",
+    "email": "b19f1c64-86ad-49dc-871f-4ca1d96b1ffa@example.test",
+    "grade": 11,
+    "class_id": "c51fc009-f924-4cde-a0ff-1d651e52c8cd",
+    "class_name": "T11-b7e99a40",
+    "average_score": 77.8,
+    "completed_exercises": 4,
+    "active": true,
+    "last_active_at": "2026-12-05T09:32:51.619431Z",
+    "account_status": "active"
+  },
+  "record": {
+    "attempt_id": "01b25553-7214-4600-a2e9-5110ed560a2a",
+    "exercise_id": "23a0c462-2a9b-4dc9-8d8d-6bdbeff689f2",
+    "skill": "reading",
+    "title": "A day of Budaya",
+    "topic": "Budaya",
+    "completed_at": "2026-12-05T09:32:50.617808Z",
+    "score": 100.0,
+    "raw_score": {
+      "value": 100.0,
+      "max": 100.0
+    }
+  },
+  "time_spent_seconds": 0,
+  "attempt": {
+    "attempt": {
+      "attempt_id": "01b25553-7214-4600-a2e9-5110ed560a2a",
+      "exercise_id": "23a0c462-2a9b-4dc9-8d8d-6bdbeff689f2",
+      "skill": "reading",
+      "title": "A day of Budaya",
+      "attempt_number": 1,
+      "source_attempt_id": null,
+      "status": "completed",
+      "current_stage": "results",
+      "revision": 7,
+      "last_activity_at": "2026-12-05T09:32:50.617808Z",
+      "last_saved_at": null,
+      "started_at": "2026-12-05T09:32:50.284967Z",
+      "submitted_at": "2026-12-05T09:32:50.617808Z",
+      "completed_at": "2026-12-05T09:32:50.617808Z",
+      "score": {
+        "value": 100.0,
+        "max": 100.0
+      }
+    },
+    "exercise": {
+      "exercise_id": "23a0c462-2a9b-4dc9-8d8d-6bdbeff689f2",
+      "difficulty": "intermediate",
+      "content_cefr_level": "B1",
+      "topic": {
+        "mode": "custom",
+        "topic_id": null,
+        "name": "Budaya"
+      },
+      "title": "A day of Budaya",
+      "instructions": "Read the story, then answer the questions.",
+      "generation_status": "ready",
+      "created_at": "2026-12-05T09:32:50.059429Z",
+      "skill": "reading",
+      "content": {
+        "passage": "This is a short story about Budaya. Daeng brought a blue kite to the festival. Rina met her friends near the old market. Andi bought a chicken sandwich for lunch.\n\nMira helped her teacher clean the classroom. Budi took the morning bus to school. Everyone gathered to talk about Budaya. The children were curious and asked many questions.\n\nLater they shared some delicious food together. For some of them it was a long journey from home. They felt grateful for a happy day. The sky was bright over the town.\n\nEveryone gathered to talk about Budaya. The children were curious and asked many questions. Later they shared some delicious food together. For some of them it was a long journey from home.\n\nThey felt grateful for a happy day. The sky was bright over the town. Everyone gathered to talk about Budaya. The children were curious and asked many questions.\n\nLater they shared some delicious food together. For some of them it was a long journey from home. They felt grateful for a happy day. The sky was bright over the town.\n\nEveryone gathered to talk about Budaya. The children were curious and asked many questions. Later they shared some delicious food together.",
+        "requested_word_count": null,
+        "question_count": 5,
+        "feedback_mode": "per_question"
+      },
+      "questions": [
+        {
+          "question_id": "610f1457-3b11-4054-8769-42a1b94261db",
+          "position": 1,
+          "question_type": "multiple_choice",
+          "question_text": "What did Daeng bring to the festival?",
+          "max_points": 1.0,
+          "options": [
+            {
+              "option_id": "6091b349-3b3b-44ba-b432-95576a299306",
+              "option_text": "A blue kite",
+              "position": 1
+            },
+            {
+              "option_id": "353e628c-04d5-476a-ab7c-b0fa20c11e32",
+              "option_text": "A red ball",
+              "position": 2
+            },
+            {
+              "option_id": "102624c2-1c9e-4cd5-900d-b38a797d23bb",
+              "option_text": "A new book",
+              "position": 3
+            },
+            {
+              "option_id": "b05c4e33-e726-44e3-8f59-4ab7b5cc1eef",
+              "option_text": "A small radio",
+              "position": 4
+            }
+          ]
+        },
+        {
+          "question_id": "bc18089f-916b-49dd-8d11-9b5b87c77a72",
+          "position": 2,
+          "question_type": "multiple_choice",
+          "question_text": "Where did Rina meet her friends?",
+          "max_points": 1.0,
+          "options": [
+            {
+              "option_id": "1fba47d2-e820-4d20-8f0c-c17cbc888385",
+              "option_text": "At the beach",
+              "position": 1
+            },
+            {
+              "option_id": "76db801c-a10a-41ef-aaa4-5d9fb4e1359b",
+              "option_text": "Near the old market",
+              "position": 2
+            },
+            {
+              "option_id": "fbe5f04e-5f64-464c-a3bd-247a1d34cfd5",
+              "option_text": "In the library",
+              "position": 3
+            },
+            {
+              "option_id": "31480a93-a3d3-4486-9017-80dac410443d",
+              "option_text": "At the bus station",
+              "position": 4
+            }
+          ]
+        },
+        {
+          "question_id": "0b5183e2-0b2b-4b58-bd4b-68bf444f3e5e",
+          "position": 3,
+          "question_type": "multiple_choice",
+          "question_text": "What did Andi buy for lunch?",
+          "max_points": 1.0,
+          "options": [
+            {
+              "option_id": "3d548749-5a4d-47bb-82cf-26576618cb8f",
+              "option_text": "A bowl of noodles",
+              "position": 1
+            },
+            {
+              "option_id": "09b6b8e8-b722-4f28-934d-727967bc3a6f",
+              "option_text": "Fried rice",
+              "position": 2
+            },
+            {
+              "option_id": "664e7266-3e5f-43be-9e50-e1168d836956",
+              "option_text": "A chicken sandwich",
+              "position": 3
+            },
+            {
+              "option_id": "c81781a7-345b-4ccd-87e5-d1a44c118350",
+              "option_text": "A bottle of water",
+              "position": 4
+            }
+          ]
+        },
+        {
+          "question_id": "1af98c9f-d38e-4a16-8ade-42e7d798cb79",
+          "position": 4,
+          "question_type": "multiple_choice",
+          "question_text": "Who did Mira help?",
+          "max_points": 1.0,
+          "options": [
+            {
+              "option_id": "7a74af4c-22dd-4480-b4ed-399ac986a589",
+              "option_text": "Her brother",
+              "position": 1
+            },
+            {
+              "option_id": "eabf2f90-16c1-4702-9f0a-5a3aad2604f7",
+              "option_text": "The shopkeeper",
+              "position": 2
+            },
+            {
+              "option_id": "1c1d1985-bd32-4a5c-936a-d8f157b903ef",
+              "option_text": "Her neighbour",
+              "position": 3
+            },
+            {
+              "option_id": "767313c9-9785-43e9-93c6-e3b6ab8a5bcc",
+              "option_text": "Her teacher",
+              "position": 4
+            }
+          ]
+        },
+        {
+          "question_id": "9e5b5fa7-90fb-4416-a10b-70f91ee38e66",
+          "position": 5,
+          "question_type": "multiple_choice",
+          "question_text": "How did Budi go to school?",
+          "max_points": 1.0,
+          "options": [
+            {
+              "option_id": "4376bb78-8eba-433f-a0f9-4ac3f354d4d6",
+              "option_text": "By the morning bus",
+              "position": 1
+            },
+            {
+              "option_id": "493c440c-a663-4842-bf76-fa10e1e9b076",
+              "option_text": "On foot",
+              "position": 2
+            },
+            {
+              "option_id": "c35f2dc1-ec9f-494b-8fc1-2bc9cf06d067",
+              "option_text": "By bicycle",
+              "position": 3
+            },
+            {
+              "option_id": "7bad694e-b707-4b81-bc0a-091d37f67170",
+              "option_text": "In his father's car",
+              "position": 4
+            }
+          ]
+        }
+      ]
+    },
+    "draft": {
+      "skill": "reading",
+      "paragraph_index": 0,
+      "offset_in_paragraph": 0,
+      "current_question_id": "9e5b5fa7-90fb-4416-a10b-70f91ee38e66",
+      "answers": [
+        {
+          "question_id": "610f1457-3b11-4054-8769-42a1b94261db",
+          "selected_option_id": "6091b349-3b3b-44ba-b432-95576a299306",
+          "response_text": null
+        },
+        {
+          "question_id": "bc18089f-916b-49dd-8d11-9b5b87c77a72",
+          "selected_option_id": "76db801c-a10a-41ef-aaa4-5d9fb4e1359b",
+          "response_text": null
+        },
+        {
+          "question_id": "0b5183e2-0b2b-4b58-bd4b-68bf444f3e5e",
+          "selected_option_id": "664e7266-3e5f-43be-9e50-e1168d836956",
+          "response_text": null
+        },
+        {
+          "question_id": "1af98c9f-d38e-4a16-8ade-42e7d798cb79",
+          "selected_option_id": "767313c9-9785-43e9-93c6-e3b6ab8a5bcc",
+          "response_text": null
+        },
+        {
+          "question_id": "9e5b5fa7-90fb-4416-a10b-70f91ee38e66",
+          "selected_option_id": "4376bb78-8eba-433f-a0f9-4ac3f354d4d6",
+          "response_text": null
+        }
+      ]
+    },
+    "answers": [
+      {
+        "answer_id": "623fc911-f709-434e-8550-858d830e6c12",
+        "question_id": "610f1457-3b11-4054-8769-42a1b94261db",
+        "selected_option_id": "6091b349-3b3b-44ba-b432-95576a299306",
+        "response_text": null,
+        "revision": 2,
+        "submitted_at": "2026-12-05T09:32:50.357850Z",
+        "grading_status": "graded",
+        "feedback_available": true
+      },
+      {
+        "answer_id": "99e031ce-ae92-4f33-8f12-a2dc461895e5",
+        "question_id": "bc18089f-916b-49dd-8d11-9b5b87c77a72",
+        "selected_option_id": "76db801c-a10a-41ef-aaa4-5d9fb4e1359b",
+        "response_text": null,
+        "revision": 2,
+        "submitted_at": "2026-12-05T09:32:50.415015Z",
+        "grading_status": "graded",
+        "feedback_available": true
+      },
+      {
+        "answer_id": "2828900d-ca06-4be9-8074-478de4d963c1",
+        "question_id": "0b5183e2-0b2b-4b58-bd4b-68bf444f3e5e",
+        "selected_option_id": "664e7266-3e5f-43be-9e50-e1168d836956",
+        "response_text": null,
+        "revision": 2,
+        "submitted_at": "2026-12-05T09:32:50.469127Z",
+        "grading_status": "graded",
+        "feedback_available": true
+      },
+      {
+        "answer_id": "9a4981ea-f8f7-443a-a31d-43a26c024b4b",
+        "question_id": "1af98c9f-d38e-4a16-8ade-42e7d798cb79",
+        "selected_option_id": "767313c9-9785-43e9-93c6-e3b6ab8a5bcc",
+        "response_text": null,
+        "revision": 2,
+        "submitted_at": "2026-12-05T09:32:50.520380Z",
+        "grading_status": "graded",
+        "feedback_available": true
+      },
+      {
+        "answer_id": "590a58c5-149e-47f9-86a5-0f8eadd22704",
+        "question_id": "9e5b5fa7-90fb-4416-a10b-70f91ee38e66",
+        "selected_option_id": "4376bb78-8eba-433f-a0f9-4ac3f354d4d6",
+        "response_text": null,
+        "revision": 2,
+        "submitted_at": "2026-12-05T09:32:50.571787Z",
+        "grading_status": "graded",
+        "feedback_available": true
+      }
+    ],
+    "conversation": null,
+    "active_jobs": [],
+    "evaluation": {
+      "evaluation_id": "55c8746e-be2a-48fb-9dfe-bb77bbfdc595",
+      "attempt_id": "01b25553-7214-4600-a2e9-5110ed560a2a",
+      "status": "completed",
+      "overall_score": 100.0,
+      "max_score": 100.0,
+      "rubric_version": "reading-quiz-v1",
+      "summary": "5 of 5 answers correct.",
+      "corrected_text": null,
+      "feedback_payload": {
+        "schema_version": 1,
+        "corrections": [],
+        "limitations": []
+      },
+      "criteria": [],
+      "quiz_summary": {
+        "question_count": 5,
+        "graded_count": 5,
+        "correct_count": 5,
+        "awarded_points": 5.0,
+        "max_points": 5.0
+      },
+      "created_at": "2026-12-05T09:32:50.617808Z",
+      "completed_at": "2026-12-05T09:32:50.617808Z"
+    }
+  },
+  "answer_feedback": [
+    {
+      "answer_id": "623fc911-f709-434e-8550-858d830e6c12",
+      "question_id": "610f1457-3b11-4054-8769-42a1b94261db",
+      "grading_status": "graded",
+      "awarded_points": 1.0,
+      "max_points": 1.0,
+      "is_correct": true,
+      "correct_option_id": "6091b349-3b3b-44ba-b432-95576a299306",
+      "reference_answer": null,
+      "explanation": "The story says: Daeng brought a blue kite to the festival.",
+      "evidence_spans": [
+        {
+          "start": 36,
+          "end": 78,
+          "original": "Daeng brought a blue kite to the festival."
+        }
+      ]
+    },
+    {
+      "answer_id": "99e031ce-ae92-4f33-8f12-a2dc461895e5",
+      "question_id": "bc18089f-916b-49dd-8d11-9b5b87c77a72",
+      "grading_status": "graded",
+      "awarded_points": 1.0,
+      "max_points": 1.0,
+      "is_correct": true,
+      "correct_option_id": "76db801c-a10a-41ef-aaa4-5d9fb4e1359b",
+      "reference_answer": null,
+      "explanation": "The story says: Rina met her friends near the old market.",
+      "evidence_spans": [
+        {
+          "start": 79,
+          "end": 120,
+          "original": "Rina met her friends near the old market."
+        }
+      ]
+    },
+    {
+      "answer_id": "2828900d-ca06-4be9-8074-478de4d963c1",
+      "question_id": "0b5183e2-0b2b-4b58-bd4b-68bf444f3e5e",
+      "grading_status": "graded",
+      "awarded_points": 1.0,
+      "max_points": 1.0,
+      "is_correct": true,
+      "correct_option_id": "664e7266-3e5f-43be-9e50-e1168d836956",
+      "reference_answer": null,
+      "explanation": "The story says: Andi bought a chicken sandwich for lunch.",
+      "evidence_spans": [
+        {
+          "start": 121,
+          "end": 162,
+          "original": "Andi bought a chicken sandwich for lunch."
+        }
+      ]
+    },
+    {
+      "answer_id": "9a4981ea-f8f7-443a-a31d-43a26c024b4b",
+      "question_id": "1af98c9f-d38e-4a16-8ade-42e7d798cb79",
+      "grading_status": "graded",
+      "awarded_points": 1.0,
+      "max_points": 1.0,
+      "is_correct": true,
+      "correct_option_id": "767313c9-9785-43e9-93c6-e3b6ab8a5bcc",
+      "reference_answer": null,
+      "explanation": "The story says: Mira helped her teacher clean the classroom.",
+      "evidence_spans": [
+        {
+          "start": 164,
+          "end": 208,
+          "original": "Mira helped her teacher clean the classroom."
+        }
+      ]
+    },
+    {
+      "answer_id": "590a58c5-149e-47f9-86a5-0f8eadd22704",
+      "question_id": "9e5b5fa7-90fb-4416-a10b-70f91ee38e66",
+      "grading_status": "graded",
+      "awarded_points": 1.0,
+      "max_points": 1.0,
+      "is_correct": true,
+      "correct_option_id": "4376bb78-8eba-433f-a0f9-4ac3f354d4d6",
+      "reference_answer": null,
+      "explanation": "The story says: Budi took the morning bus to school.",
+      "evidence_spans": [
+        {
+          "start": 209,
+          "end": 245,
+          "original": "Budi took the morning bus to school."
+        }
+      ]
+    }
+  ],
+  "transcript": null,
+  "messages": []
+}

@@ -42,8 +42,8 @@ class GalleryScreen extends StatelessWidget {
       ('login', (_) => const LoginScreen()),
       ('login-loading', (_) => const _FrozenLogin()),
       ('login-error', (_) => const LoginScreen(initialState: LoginState.error)),
-      ('register', (_) => const RegisterScreen()),
-      ('register-error', (_) => const RegisterScreen(showErrors: true)),
+      ('register', (_) => const DemoScope(child: RegisterScreen())),
+      ('register-error', (_) => const DemoScope(child: RegisterScreen(showErrors: true))),
     ],
     'Dashboard': [
       ('lanjutkan latihan', (_) => const DemoScope(child: DashboardScreen())),

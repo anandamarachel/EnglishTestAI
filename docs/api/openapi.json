@@ -3,7 +3,7 @@
   "info": {
     "title": "English Practice API — implementation contract",
     "version": "0.1.0",
-    "description": "Contract-first specification. Health, authentication (register, login, refresh, logout, password forgot/reset/change) current-profile, dashboard, attempt history, capabilities, topic and persona operations, all four practice flows (Writing, Reading, Listening, Speaking), private media metadata/download and AI job operations are implemented. Nothing is planned and marked x-implementation-status=planned. Import this file for design review; the running FastAPI /openapi.json and /docs remain limited to implemented routes. Requests reject unknown fields. Owner identity comes from the verified session. No 500-character Writing limit; live transcription is optional. All examples are synthetic; capacity and token lifetime examples do not establish deployment policy."
+    "description": "Contract-first specification. Health, authentication (register, login, refresh, logout, password forgot/reset/change) current-profile, dashboard, attempt history, capabilities, topic and persona operations, all four practice flows (Writing, Reading, Listening, Speaking), private media metadata/download AI job operations, school classes and the web admin (admin role only) are implemented. Nothing is planned and marked x-implementation-status=planned. Import this file for design review; the running FastAPI /openapi.json and /docs remain limited to implemented routes. Requests reject unknown fields. Owner identity comes from the verified session. No 500-character Writing limit; live transcription is optional. All examples are synthetic; capacity and token lifetime examples do not establish deployment policy."
   },
   "servers": [
     {
@@ -55,6 +55,14 @@
     },
     {
       "name": "Jobs"
+    },
+    {
+      "name": "School",
+      "description": "Classes students belong to."
+    },
+    {
+      "name": "Admin",
+      "description": "Web admin: monitoring students and classes. Admin role only."
     }
   ],
   "paths": {
@@ -157,6 +165,11 @@
                       "email": "learner@example.test",
                       "display_name": "Sample Learner",
                       "user_role": "student",
+                      "school_class": {
+                        "class_id": "10000000-0000-4000-8000-0000000000c1",
+                        "name": "X-A",
+                        "grade": 10
+                      },
                       "created_at": "2026-11-09T08:00:00Z"
                     }
                   }
@@ -198,7 +211,8 @@
                     "display_name": "Sample Learner",
                     "password": "EXAMPLE_ONLY_CHANGE_ME",
                     "password_confirmation": "EXAMPLE_ONLY_CHANGE_ME",
-                    "user_role": "student"
+                    "user_role": "student",
+                    "class_id": "10000000-0000-4000-8000-0000000000c1"
                   }
                 }
               }
@@ -236,6 +250,11 @@
                         "email": "learner@example.test",
                         "display_name": "Sample Learner",
                         "user_role": "student",
+                        "school_class": {
+                          "class_id": "10000000-0000-4000-8000-0000000000c1",
+                          "name": "X-A",
+                          "grade": 10
+                        },
                         "created_at": "2026-11-09T08:00:00Z"
                       }
                     }
@@ -316,6 +335,11 @@
                         "email": "learner@example.test",
                         "display_name": "Sample Learner",
                         "user_role": "student",
+                        "school_class": {
+                          "class_id": "10000000-0000-4000-8000-0000000000c1",
+                          "name": "X-A",
+                          "grade": 10
+                        },
                         "created_at": "2026-11-09T08:00:00Z"
                       }
                     }
@@ -603,6 +627,11 @@
                       "email": "learner@example.test",
                       "display_name": "Sample Learner",
                       "user_role": "student",
+                      "school_class": {
+                        "class_id": "10000000-0000-4000-8000-0000000000c1",
+                        "name": "X-A",
+                        "grade": 10
+                      },
                       "created_at": "2026-11-09T08:00:00Z"
                     }
                   }
@@ -650,6 +679,11 @@
                       "email": "learner@example.test",
                       "display_name": "Sample Learner",
                       "user_role": "student",
+                      "school_class": {
+                        "class_id": "10000000-0000-4000-8000-0000000000c1",
+                        "name": "X-A",
+                        "grade": 10
+                      },
                       "created_at": "2026-11-09T08:00:00Z"
                     }
                   }
@@ -723,6 +757,11 @@
                         "email": "learner@example.test",
                         "display_name": "Sample Learner",
                         "user_role": "student",
+                        "school_class": {
+                          "class_id": "10000000-0000-4000-8000-0000000000c1",
+                          "name": "X-A",
+                          "grade": 10
+                        },
                         "created_at": "2026-11-09T08:00:00Z"
                       },
                       "resume_attempt": {
@@ -3660,6 +3699,534 @@
           }
         ]
       }
+    },
+    "/classes": {
+      "get": {
+        "operationId": "listClasses",
+        "tags": [
+          "School"
+        ],
+        "summary": "List classes",
+        "description": "Public (no login): the classes students choose from when they register, ordered by grade then name. Classes are managed on the server (make prod-classes).",
+        "x-implementation-status": "implemented",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SchoolClassList"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/400"
+          },
+          "422": {
+            "$ref": "#/components/responses/422"
+          },
+          "429": {
+            "$ref": "#/components/responses/429"
+          },
+          "503": {
+            "$ref": "#/components/responses/503"
+          }
+        }
+      }
+    },
+    "/admin/me": {
+      "get": {
+        "operationId": "getAdminProfile",
+        "tags": [
+          "Admin"
+        ],
+        "summary": "Get admin profile",
+        "description": "Profile of the logged-in admin. Call it right after /auth/login: 403 means the account is not an admin. Admins are created only on the server (make prod-create-admin), never by registration.",
+        "x-implementation-status": "implemented",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/User"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/400"
+          },
+          "401": {
+            "$ref": "#/components/responses/401"
+          },
+          "403": {
+            "$ref": "#/components/responses/403"
+          },
+          "404": {
+            "$ref": "#/components/responses/404"
+          },
+          "422": {
+            "$ref": "#/components/responses/422"
+          },
+          "429": {
+            "$ref": "#/components/responses/429"
+          },
+          "503": {
+            "$ref": "#/components/responses/503"
+          }
+        }
+      }
+    },
+    "/admin/dashboard": {
+      "get": {
+        "operationId": "getAdminDashboard",
+        "tags": [
+          "Admin"
+        ],
+        "summary": "Get school dashboard",
+        "description": "Whole-school summary: students (active = practised in the last 7 days), classes, average score (0-100), completed exercises and average per skill, average per grade (average of student averages), and the 10 most recent completed exercises.",
+        "x-implementation-status": "implemented",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminDashboard"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/400"
+          },
+          "401": {
+            "$ref": "#/components/responses/401"
+          },
+          "403": {
+            "$ref": "#/components/responses/403"
+          },
+          "404": {
+            "$ref": "#/components/responses/404"
+          },
+          "422": {
+            "$ref": "#/components/responses/422"
+          },
+          "429": {
+            "$ref": "#/components/responses/429"
+          },
+          "503": {
+            "$ref": "#/components/responses/503"
+          }
+        }
+      }
+    },
+    "/admin/students": {
+      "get": {
+        "operationId": "listStudents",
+        "tags": [
+          "Admin"
+        ],
+        "summary": "List students",
+        "description": "Students ordered by name, with page-number pagination. query matches part of the name or email (case-insensitive; % and _ are literal). grade and class_id filter.",
+        "x-implementation-status": "implemented",
+        "parameters": [
+          {
+            "name": "query",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 100,
+              "default": ""
+            },
+            "description": "Part of the name or email."
+          },
+          {
+            "name": "grade",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 12,
+              "minimum": 10
+            }
+          },
+          {
+            "name": "class_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "default": 1
+            }
+          },
+          {
+            "name": "page_size",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "default": 10
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StudentPage"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/400"
+          },
+          "401": {
+            "$ref": "#/components/responses/401"
+          },
+          "403": {
+            "$ref": "#/components/responses/403"
+          },
+          "404": {
+            "$ref": "#/components/responses/404"
+          },
+          "422": {
+            "$ref": "#/components/responses/422"
+          },
+          "429": {
+            "$ref": "#/components/responses/429"
+          },
+          "503": {
+            "$ref": "#/components/responses/503"
+          }
+        }
+      }
+    },
+    "/admin/students/{student_id}": {
+      "get": {
+        "operationId": "getStudent",
+        "tags": [
+          "Admin"
+        ],
+        "summary": "Get student detail",
+        "description": "One student's summary, learning time (each attempt counts from start to submission, at most 60 minutes), average per skill and completed exercises, newest first.",
+        "x-implementation-status": "implemented",
+        "parameters": [
+          {
+            "name": "student_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StudentDetail"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/400"
+          },
+          "401": {
+            "$ref": "#/components/responses/401"
+          },
+          "403": {
+            "$ref": "#/components/responses/403"
+          },
+          "404": {
+            "$ref": "#/components/responses/404"
+          },
+          "422": {
+            "$ref": "#/components/responses/422"
+          },
+          "429": {
+            "$ref": "#/components/responses/429"
+          },
+          "503": {
+            "$ref": "#/components/responses/503"
+          }
+        }
+      },
+      "patch": {
+        "operationId": "updateStudent",
+        "tags": [
+          "Admin"
+        ],
+        "summary": "Move or deactivate a student",
+        "description": "Move a student to another class and/or deactivate or reactivate the account. Deactivated students are logged out at once and cannot log in. Students only.",
+        "x-implementation-status": "implemented",
+        "parameters": [
+          {
+            "name": "student_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StudentSummary"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/400"
+          },
+          "401": {
+            "$ref": "#/components/responses/401"
+          },
+          "403": {
+            "$ref": "#/components/responses/403"
+          },
+          "404": {
+            "$ref": "#/components/responses/404"
+          },
+          "409": {
+            "$ref": "#/components/responses/409"
+          },
+          "413": {
+            "$ref": "#/components/responses/413"
+          },
+          "422": {
+            "$ref": "#/components/responses/422"
+          },
+          "429": {
+            "$ref": "#/components/responses/429"
+          },
+          "503": {
+            "$ref": "#/components/responses/503"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateStudentRequest"
+              },
+              "examples": {
+                "default": {
+                  "value": {
+                    "class_id": "10000000-0000-4000-8000-0000000000c2",
+                    "account_status": "active"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/students/{student_id}/attempts/{attempt_id}": {
+      "get": {
+        "operationId": "getStudentExercise",
+        "tags": [
+          "Admin"
+        ],
+        "summary": "Get a student's completed exercise",
+        "description": "A completed exercise exactly as the student sees it (exercise, text or answers, AI evaluation), plus answer keys for quizzes, the Listening transcript and the Speaking conversation. Voice recordings are never shared (audio is null). 404 when the attempt does not belong to the student or is not completed.",
+        "x-implementation-status": "implemented",
+        "parameters": [
+          {
+            "name": "student_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "attempt_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminExerciseDetail"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/400"
+          },
+          "401": {
+            "$ref": "#/components/responses/401"
+          },
+          "403": {
+            "$ref": "#/components/responses/403"
+          },
+          "404": {
+            "$ref": "#/components/responses/404"
+          },
+          "422": {
+            "$ref": "#/components/responses/422"
+          },
+          "429": {
+            "$ref": "#/components/responses/429"
+          },
+          "503": {
+            "$ref": "#/components/responses/503"
+          }
+        }
+      }
+    },
+    "/admin/classes": {
+      "get": {
+        "operationId": "listClassSummaries",
+        "tags": [
+          "Admin"
+        ],
+        "summary": "List classes",
+        "description": "Classes (optionally of one grade) with student counts, active students, average score and per-skill results.",
+        "x-implementation-status": "implemented",
+        "parameters": [
+          {
+            "name": "grade",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 12,
+              "minimum": 10
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ClassSummaryList"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/400"
+          },
+          "401": {
+            "$ref": "#/components/responses/401"
+          },
+          "403": {
+            "$ref": "#/components/responses/403"
+          },
+          "404": {
+            "$ref": "#/components/responses/404"
+          },
+          "422": {
+            "$ref": "#/components/responses/422"
+          },
+          "429": {
+            "$ref": "#/components/responses/429"
+          },
+          "503": {
+            "$ref": "#/components/responses/503"
+          }
+        }
+      }
+    },
+    "/admin/classes/{class_id}": {
+      "get": {
+        "operationId": "getClassSummary",
+        "tags": [
+          "Admin"
+        ],
+        "summary": "Get class",
+        "description": "One class's summary. Its students: GET /admin/students?class_id=...",
+        "x-implementation-status": "implemented",
+        "parameters": [
+          {
+            "name": "class_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ClassSummary"
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/400"
+          },
+          "401": {
+            "$ref": "#/components/responses/401"
+          },
+          "403": {
+            "$ref": "#/components/responses/403"
+          },
+          "404": {
+            "$ref": "#/components/responses/404"
+          },
+          "422": {
+            "$ref": "#/components/responses/422"
+          },
+          "429": {
+            "$ref": "#/components/responses/429"
+          },
+          "503": {
+            "$ref": "#/components/responses/503"
+          }
+        }
+      }
     }
   },
   "components": {
@@ -3970,6 +4537,27 @@
             }
           }
         }
+      },
+      "403": {
+        "description": "Logged in, but this account may not use the operation (admin only).",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Error"
+            },
+            "examples": {
+              "default": {
+                "value": {
+                  "code": "FORBIDDEN",
+                  "message": "Admin access only.",
+                  "request_id": "10000000-0000-4000-8000-000000000017",
+                  "retryable": false,
+                  "details": []
+                }
+              }
+            }
+          }
+        }
       }
     },
     "schemas": {
@@ -4219,12 +4807,24 @@
             "type": "string",
             "enum": [
               "student",
-              "teacher"
+              "teacher",
+              "admin"
             ]
           },
           "created_at": {
             "type": "string",
             "format": "date-time"
+          },
+          "school_class": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ClassRef"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Students' class. Null for teachers, admins and students registered before classes existed."
           }
         },
         "required": [
@@ -4232,6 +4832,7 @@
           "email",
           "display_name",
           "user_role",
+          "school_class",
           "created_at"
         ],
         "additionalProperties": false,
@@ -4241,6 +4842,11 @@
             "email": "learner@example.test",
             "display_name": "Sample Learner",
             "user_role": "student",
+            "school_class": {
+              "class_id": "10000000-0000-4000-8000-0000000000c1",
+              "name": "X-A",
+              "grade": 10
+            },
             "created_at": "2026-11-09T08:00:00Z"
           }
         ]
@@ -4287,6 +4893,11 @@
               "email": "learner@example.test",
               "display_name": "Sample Learner",
               "user_role": "student",
+              "school_class": {
+                "class_id": "10000000-0000-4000-8000-0000000000c1",
+                "name": "X-A",
+                "grade": 10
+              },
               "created_at": "2026-11-09T08:00:00Z"
             }
           }
@@ -6901,6 +7512,11 @@
               "email": "learner@example.test",
               "display_name": "Sample Learner",
               "user_role": "student",
+              "school_class": {
+                "class_id": "10000000-0000-4000-8000-0000000000c1",
+                "name": "X-A",
+                "grade": 10
+              },
               "created_at": "2026-11-09T08:00:00Z"
             },
             "resume_attempt": {
@@ -7217,6 +7833,18 @@
               "student",
               "teacher"
             ]
+          },
+          "class_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uuid"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Required when user_role is student (choose from GET /classes); must be omitted or null for teachers. The admin role cannot be registered."
           }
         },
         "required": [
@@ -7227,14 +7855,15 @@
           "user_role"
         ],
         "additionalProperties": false,
-        "description": "Confirmation must match. Role is a profile label, not permission to access other students.",
+        "description": "Confirmation must match. Students choose their class (GET /classes). Role is a profile label, not permission to access other students.",
         "examples": [
           {
             "email": "learner@example.test",
             "display_name": "Sample Learner",
             "password": "EXAMPLE_ONLY_CHANGE_ME",
             "password_confirmation": "EXAMPLE_ONLY_CHANGE_ME",
-            "user_role": "student"
+            "user_role": "student",
+            "class_id": "10000000-0000-4000-8000-0000000000c1"
           }
         ]
       },
@@ -8156,6 +8785,578 @@
         "examples": [
           {
             "message": "Request accepted."
+          }
+        ]
+      },
+      "ClassRef": {
+        "properties": {
+          "class_id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "name": {
+            "type": "string"
+          },
+          "grade": {
+            "type": "integer"
+          }
+        },
+        "type": "object",
+        "required": [
+          "class_id",
+          "name",
+          "grade"
+        ],
+        "additionalProperties": false
+      },
+      "SchoolClass": {
+        "properties": {
+          "class_id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "name": {
+            "type": "string"
+          },
+          "grade": {
+            "type": "integer"
+          }
+        },
+        "type": "object",
+        "required": [
+          "class_id",
+          "name",
+          "grade"
+        ],
+        "additionalProperties": false
+      },
+      "SchoolClassList": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/SchoolClass"
+            },
+            "type": "array"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "additionalProperties": false
+      },
+      "ModuleScore": {
+        "properties": {
+          "skill": {
+            "$ref": "#/components/schemas/Skill"
+          },
+          "average_score": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 100.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "completed_exercises": {
+            "type": "integer"
+          }
+        },
+        "type": "object",
+        "required": [
+          "skill",
+          "average_score",
+          "completed_exercises"
+        ],
+        "additionalProperties": false
+      },
+      "StudentSummary": {
+        "properties": {
+          "student_id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "name": {
+            "type": "string"
+          },
+          "email": {
+            "type": "string"
+          },
+          "grade": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "class_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uuid"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "class_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "average_score": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 100.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "completed_exercises": {
+            "type": "integer"
+          },
+          "active": {
+            "type": "boolean"
+          },
+          "last_active_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "account_status": {
+            "type": "string",
+            "enum": [
+              "active",
+              "deactivated"
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "student_id",
+          "name",
+          "email",
+          "grade",
+          "class_id",
+          "class_name",
+          "average_score",
+          "completed_exercises",
+          "active",
+          "last_active_at",
+          "account_status"
+        ],
+        "additionalProperties": false
+      },
+      "StudentPage": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/StudentSummary"
+            },
+            "type": "array"
+          },
+          "page": {
+            "type": "integer"
+          },
+          "page_size": {
+            "type": "integer"
+          },
+          "total": {
+            "type": "integer"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items",
+          "page",
+          "page_size",
+          "total"
+        ],
+        "additionalProperties": false
+      },
+      "ClassSummary": {
+        "properties": {
+          "class_id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "name": {
+            "type": "string"
+          },
+          "grade": {
+            "type": "integer"
+          },
+          "homeroom": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "student_count": {
+            "type": "integer"
+          },
+          "active_count": {
+            "type": "integer"
+          },
+          "average_score": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 100.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "completed_exercises": {
+            "type": "integer"
+          },
+          "modules": {
+            "items": {
+              "$ref": "#/components/schemas/ModuleScore"
+            },
+            "type": "array"
+          }
+        },
+        "type": "object",
+        "required": [
+          "class_id",
+          "name",
+          "grade",
+          "homeroom",
+          "student_count",
+          "active_count",
+          "average_score",
+          "completed_exercises",
+          "modules"
+        ],
+        "additionalProperties": false
+      },
+      "ClassSummaryList": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/ClassSummary"
+            },
+            "type": "array"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "additionalProperties": false
+      },
+      "ExerciseRecord": {
+        "properties": {
+          "attempt_id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "exercise_id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "skill": {
+            "$ref": "#/components/schemas/Skill"
+          },
+          "topic": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "completed_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "score": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 100.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "raw_score": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Score"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "attempt_id",
+          "exercise_id",
+          "skill",
+          "title",
+          "topic",
+          "completed_at",
+          "score",
+          "raw_score"
+        ],
+        "additionalProperties": false
+      },
+      "StudentDetail": {
+        "properties": {
+          "student": {
+            "$ref": "#/components/schemas/StudentSummary"
+          },
+          "learning_time_seconds": {
+            "type": "integer"
+          },
+          "modules": {
+            "items": {
+              "$ref": "#/components/schemas/ModuleScore"
+            },
+            "type": "array"
+          },
+          "history": {
+            "items": {
+              "$ref": "#/components/schemas/ExerciseRecord"
+            },
+            "type": "array"
+          }
+        },
+        "type": "object",
+        "required": [
+          "student",
+          "learning_time_seconds",
+          "modules",
+          "history"
+        ],
+        "additionalProperties": false
+      },
+      "GradePerformance": {
+        "properties": {
+          "grade": {
+            "type": "integer"
+          },
+          "average_score": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 100.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "student_count": {
+            "type": "integer"
+          },
+          "class_count": {
+            "type": "integer"
+          }
+        },
+        "type": "object",
+        "required": [
+          "grade",
+          "average_score",
+          "student_count",
+          "class_count"
+        ],
+        "additionalProperties": false
+      },
+      "RecentActivity": {
+        "properties": {
+          "student": {
+            "$ref": "#/components/schemas/StudentSummary"
+          },
+          "record": {
+            "$ref": "#/components/schemas/ExerciseRecord"
+          }
+        },
+        "type": "object",
+        "required": [
+          "student",
+          "record"
+        ],
+        "additionalProperties": false
+      },
+      "AdminDashboard": {
+        "properties": {
+          "total_students": {
+            "type": "integer"
+          },
+          "active_students": {
+            "type": "integer"
+          },
+          "total_classes": {
+            "type": "integer"
+          },
+          "average_score": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 100.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "modules": {
+            "items": {
+              "$ref": "#/components/schemas/ModuleScore"
+            },
+            "type": "array"
+          },
+          "grades": {
+            "items": {
+              "$ref": "#/components/schemas/GradePerformance"
+            },
+            "type": "array"
+          },
+          "recent": {
+            "items": {
+              "$ref": "#/components/schemas/RecentActivity"
+            },
+            "type": "array"
+          }
+        },
+        "type": "object",
+        "required": [
+          "total_students",
+          "active_students",
+          "total_classes",
+          "average_score",
+          "modules",
+          "grades",
+          "recent"
+        ],
+        "additionalProperties": false
+      },
+      "AdminExerciseDetail": {
+        "properties": {
+          "student": {
+            "$ref": "#/components/schemas/StudentSummary"
+          },
+          "record": {
+            "$ref": "#/components/schemas/ExerciseRecord"
+          },
+          "time_spent_seconds": {
+            "type": "integer"
+          },
+          "attempt": {
+            "$ref": "#/components/schemas/AttemptDetail"
+          },
+          "answer_feedback": {
+            "items": {
+              "$ref": "#/components/schemas/AnswerFeedback"
+            },
+            "type": "array"
+          },
+          "transcript": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Transcript"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "messages": {
+            "items": {
+              "$ref": "#/components/schemas/Message"
+            },
+            "type": "array"
+          }
+        },
+        "type": "object",
+        "required": [
+          "student",
+          "record",
+          "time_spent_seconds",
+          "attempt",
+          "answer_feedback",
+          "transcript",
+          "messages"
+        ],
+        "additionalProperties": false
+      },
+      "UpdateStudentRequest": {
+        "properties": {
+          "class_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uuid"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Move the student to this class."
+          },
+          "account_status": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "active",
+                  "deactivated"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "deactivated blocks login and ends every session at once."
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "examples": [
+          {
+            "class_id": "10000000-0000-4000-8000-0000000000c2",
+            "account_status": "active"
           }
         ]
       }

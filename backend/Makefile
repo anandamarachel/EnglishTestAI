@@ -1,9 +1,12 @@
 .DEFAULT_GOAL := help
 .PHONY: help start stop restart logs status reset-mail reset env \
 	setup db-up db-down migrate seed dev worker check test test-db \
-	contract-export contract-check up down
+	contract-export contract-check up down \
+	prod-env prod-start prod-stop prod-logs prod-status prod-backup \
+	create-admin classes prod-create-admin prod-classes
 
 COMPOSE := docker compose --profile full
+PROD := docker compose -f compose.yaml -f deploy/compose.prod.yaml --profile full
 API_URL := http://localhost:$(or $(shell grep -E '^API_PORT=' .env 2>/dev/null | cut -d= -f2),8000)
 
 # ---------------------------------------------------------------------------------------
@@ -12,11 +15,15 @@ API_URL := http://localhost:$(or $(shell grep -E '^API_PORT=' .env 2>/dev/null |
 
 help: ## Show these commands
 	@echo "Run the backend (needs only Docker):"
-	@grep -hE '^(start|stop|restart|logs|status|reset-mail|reset):.*## ' $(MAKEFILE_LIST) \
+	@grep -hE '^(start|stop|restart|logs|status|reset-mail|create-admin|classes|reset):.*## ' $(MAKEFILE_LIST) \
 		| awk -F':.*## ' '{printf "  make %-12s %s\n", $$1, $$2}'
 	@echo ""
 	@echo "Backend development (needs Python 3.14 + uv):"
 	@grep -hE '^(setup|db-up|db-down|migrate|seed|dev|worker|check|test-db|contract-export):.*## ' $(MAKEFILE_LIST) \
+		| awk -F':.*## ' '{printf "  make %-16s %s\n", $$1, $$2}'
+	@echo ""
+	@echo "Production server (guide: deploy/README.md):"
+	@grep -hE '^prod-[a-z-]+:.*## ' $(MAKEFILE_LIST) \
 		| awk -F':.*## ' '{printf "  make %-16s %s\n", $$1, $$2}'
 
 env:
@@ -51,6 +58,13 @@ status: ## Show which containers are running
 reset-mail: ## Print the newest password-reset email (development has no real email)
 	@$(COMPOSE) exec -T api sh -c 'f=$$(ls -t /app/var/outbox 2>/dev/null | head -1); \
 		if [ -n "$$f" ]; then cat "/app/var/outbox/$$f"; else echo "No reset emails yet."; fi'
+
+create-admin: ## Create a web admin (make create-admin EMAIL=you@x.id NAME="Admin Sekolah")
+	@$(COMPOSE) run --rm --no-deps migrate python -m app.modules.admin.create_admin \
+		--email "$(EMAIL)" --name "$(NAME)"
+
+classes: ## Manage classes (make classes ARGS="add X-A --grade 10"; ARGS=list to see them)
+	@$(COMPOSE) run --rm --no-deps migrate python -m app.modules.school.cli $(or $(ARGS),list)
 
 reset: ## DELETE all local data (accounts, exercises, audio) and start fresh
 	@printf "This deletes every local account, exercise and recording. Type 'yes' to continue: "; \
@@ -106,3 +120,35 @@ up:
 
 down:
 	$(COMPOSE) down
+
+# ---------------------------------------------------------------------------------------
+# Production server (one VM, HTTPS via Caddy). Guide: deploy/README.md
+# ---------------------------------------------------------------------------------------
+
+prod-env: ## Create the server .env (make prod-env DOMAIN=your.domain)
+	@deploy/init-env.sh "$(DOMAIN)"
+
+prod-start: ## Build and start (or update) everything with HTTPS, then add starter data
+	@test -f .env || { echo "No .env yet: run make prod-env DOMAIN=your.domain"; exit 1; }
+	@$(PROD) up -d --build --wait --remove-orphans
+	@$(PROD) run --rm --no-deps migrate python -m app.modules.catalog.seed
+	@echo "Running at https://$$(grep -E '^DOMAIN=' .env | cut -d= -f2)/api/v1"
+
+prod-stop: ## Stop everything (data kept)
+	@$(PROD) stop
+
+prod-logs: ## Follow the API, worker and Caddy logs
+	@$(PROD) logs -f --tail=100 api worker caddy
+
+prod-status: ## Show which containers are running
+	@$(PROD) ps -a
+
+prod-backup: ## Back up the database and audio into backups/
+	@deploy/backup.sh
+
+prod-create-admin: ## Create a web admin (EMAIL=... NAME="..."; asks for the password)
+	@$(PROD) run --rm --no-deps migrate python -m app.modules.admin.create_admin \
+		--email "$(EMAIL)" --name "$(NAME)"
+
+prod-classes: ## Manage classes (ARGS="add X-A --grade 10"; ARGS=list to see them)
+	@$(PROD) run --rm --no-deps migrate python -m app.modules.school.cli $(or $(ARGS),list)

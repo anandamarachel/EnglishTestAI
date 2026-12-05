@@ -1,0 +1,32 @@
+{
+  "class_id": "c51fc009-f924-4cde-a0ff-1d651e52c8cd",
+  "name": "T11-b7e99a40",
+  "grade": 11,
+  "homeroom": "Pak Budi",
+  "student_count": 1,
+  "active_count": 1,
+  "average_score": 77.8,
+  "completed_exercises": 4,
+  "modules": [
+    {
+      "skill": "writing",
+      "average_score": 61.1,
+      "completed_exercises": 1
+    },
+    {
+      "skill": "reading",
+      "average_score": 100.0,
+      "completed_exercises": 1
+    },
+    {
+      "skill": "listening",
+      "average_score": 100.0,
+      "completed_exercises": 1
+    },
+    {
+      "skill": "speaking",
+      "average_score": 50.0,
+      "completed_exercises": 1
+    }
+  ]
+}

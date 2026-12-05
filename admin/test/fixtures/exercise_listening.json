@@ -1,0 +1,343 @@
+{
+  "student": {
+    "student_id": "142ee34c-6e0f-4509-bb09-3e2c09192345",
+    "name": "Andi Pratama",
+    "email": "b19f1c64-86ad-49dc-871f-4ca1d96b1ffa@example.test",
+    "grade": 11,
+    "class_id": "c51fc009-f924-4cde-a0ff-1d651e52c8cd",
+    "class_name": "T11-b7e99a40",
+    "average_score": 77.8,
+    "completed_exercises": 4,
+    "active": true,
+    "last_active_at": "2026-12-05T09:32:51.619431Z",
+    "account_status": "active"
+  },
+  "record": {
+    "attempt_id": "fa9f03e6-723b-41a1-9a4c-811d5189750d",
+    "exercise_id": "e6cc1ccc-3b73-4e02-ace1-0842a444a90b",
+    "skill": "listening",
+    "title": "A conversation about Sekolah",
+    "topic": "Sekolah",
+    "completed_at": "2026-12-05T09:32:51.619431Z",
+    "score": 100.0,
+    "raw_score": {
+      "value": 100.0,
+      "max": 100.0
+    }
+  },
+  "time_spent_seconds": 0,
+  "attempt": {
+    "attempt": {
+      "attempt_id": "fa9f03e6-723b-41a1-9a4c-811d5189750d",
+      "exercise_id": "e6cc1ccc-3b73-4e02-ace1-0842a444a90b",
+      "skill": "listening",
+      "title": "A conversation about Sekolah",
+      "attempt_number": 1,
+      "source_attempt_id": null,
+      "status": "completed",
+      "current_stage": "results",
+      "revision": 3,
+      "last_activity_at": "2026-12-05T09:32:51.619431Z",
+      "last_saved_at": "2026-12-05T09:32:51.545887Z",
+      "started_at": "2026-12-05T09:32:51.482473Z",
+      "submitted_at": "2026-12-05T09:32:51.619431Z",
+      "completed_at": "2026-12-05T09:32:51.619431Z",
+      "score": {
+        "value": 100.0,
+        "max": 100.0
+      }
+    },
+    "exercise": {
+      "exercise_id": "e6cc1ccc-3b73-4e02-ace1-0842a444a90b",
+      "difficulty": "intermediate",
+      "content_cefr_level": "B1",
+      "topic": {
+        "mode": "custom",
+        "topic_id": null,
+        "name": "Sekolah"
+      },
+      "title": "A conversation about Sekolah",
+      "instructions": "Listen to the conversation, then answer the questions.",
+      "generation_status": "ready",
+      "created_at": "2026-12-05T09:32:51.296553Z",
+      "skill": "listening",
+      "content": {
+        "audio": {
+          "media_id": "75aacd56-d395-4f5c-a235-c51cfe745620",
+          "purpose": "listening_audio",
+          "mime_type": "audio/wav",
+          "size_bytes": 425324,
+          "duration_ms": 53160,
+          "status": "ready",
+          "available": true
+        },
+        "question_count": 3,
+        "feedback_mode": "after_submission",
+        "transcript_policy": "after_submission"
+      },
+      "questions": [
+        {
+          "question_id": "e86ebe61-6a7e-47bb-8040-63198f79233a",
+          "position": 1,
+          "question_type": "multiple_choice",
+          "question_text": "What did Daeng bring to the festival?",
+          "max_points": 1.0,
+          "options": [
+            {
+              "option_id": "b676935e-2304-4394-b9fa-2b1df7f07816",
+              "option_text": "A blue kite",
+              "position": 1
+            },
+            {
+              "option_id": "667daf3d-fbac-4a64-a45d-cf87937d470d",
+              "option_text": "A red ball",
+              "position": 2
+            },
+            {
+              "option_id": "01d43dd0-a5cf-4fcd-9548-529d75cdf052",
+              "option_text": "A new book",
+              "position": 3
+            },
+            {
+              "option_id": "59e77339-aa0c-4b16-b12d-280496bc4f2a",
+              "option_text": "A small radio",
+              "position": 4
+            }
+          ]
+        },
+        {
+          "question_id": "6380c2c1-17f5-4c5f-8296-fde05d8f4599",
+          "position": 2,
+          "question_type": "multiple_choice",
+          "question_text": "Where did Rina meet her friends?",
+          "max_points": 1.0,
+          "options": [
+            {
+              "option_id": "541cc55f-4bdd-4a43-b404-ccddcdb3e674",
+              "option_text": "At the beach",
+              "position": 1
+            },
+            {
+              "option_id": "ff885624-0e92-4402-908d-01aabe6b0966",
+              "option_text": "Near the old market",
+              "position": 2
+            },
+            {
+              "option_id": "023ec43f-c4e3-4edb-9301-a6657d3c8806",
+              "option_text": "In the library",
+              "position": 3
+            },
+            {
+              "option_id": "cbb44507-0096-40f8-a7ea-1839709bc399",
+              "option_text": "At the bus station",
+              "position": 4
+            }
+          ]
+        },
+        {
+          "question_id": "ae068199-6792-4cdd-bd44-403c19b8b5c8",
+          "position": 3,
+          "question_type": "multiple_choice",
+          "question_text": "What did Andi buy for lunch?",
+          "max_points": 1.0,
+          "options": [
+            {
+              "option_id": "66177522-e349-4a9b-b5b2-1728dd776a44",
+              "option_text": "A bowl of noodles",
+              "position": 1
+            },
+            {
+              "option_id": "bee462dd-8710-4092-853e-00f708333282",
+              "option_text": "Fried rice",
+              "position": 2
+            },
+            {
+              "option_id": "75fb5607-e17a-4c4f-8e31-920cf33d180b",
+              "option_text": "A chicken sandwich",
+              "position": 3
+            },
+            {
+              "option_id": "b886589a-0270-4c0c-a813-4938e02f7a25",
+              "option_text": "A bottle of water",
+              "position": 4
+            }
+          ]
+        }
+      ]
+    },
+    "draft": {
+      "skill": "listening",
+      "playback_position_ms": 0,
+      "current_question_id": null,
+      "answers": [
+        {
+          "question_id": "e86ebe61-6a7e-47bb-8040-63198f79233a",
+          "selected_option_id": "b676935e-2304-4394-b9fa-2b1df7f07816",
+          "response_text": null
+        },
+        {
+          "question_id": "6380c2c1-17f5-4c5f-8296-fde05d8f4599",
+          "selected_option_id": "ff885624-0e92-4402-908d-01aabe6b0966",
+          "response_text": null
+        },
+        {
+          "question_id": "ae068199-6792-4cdd-bd44-403c19b8b5c8",
+          "selected_option_id": "75fb5607-e17a-4c4f-8e31-920cf33d180b",
+          "response_text": null
+        }
+      ]
+    },
+    "answers": [
+      {
+        "answer_id": "46695352-bbbe-415d-821d-1c65d5798c76",
+        "question_id": "e86ebe61-6a7e-47bb-8040-63198f79233a",
+        "selected_option_id": "b676935e-2304-4394-b9fa-2b1df7f07816",
+        "response_text": null,
+        "revision": 3,
+        "submitted_at": "2026-12-05T09:32:51.619431Z",
+        "grading_status": "graded",
+        "feedback_available": true
+      },
+      {
+        "answer_id": "fd978ba6-0ddb-43a4-a0e6-bf9c3aed52c5",
+        "question_id": "6380c2c1-17f5-4c5f-8296-fde05d8f4599",
+        "selected_option_id": "ff885624-0e92-4402-908d-01aabe6b0966",
+        "response_text": null,
+        "revision": 3,
+        "submitted_at": "2026-12-05T09:32:51.619431Z",
+        "grading_status": "graded",
+        "feedback_available": true
+      },
+      {
+        "answer_id": "2e5cd172-dec2-4950-8cce-b981139bc65d",
+        "question_id": "ae068199-6792-4cdd-bd44-403c19b8b5c8",
+        "selected_option_id": "75fb5607-e17a-4c4f-8e31-920cf33d180b",
+        "response_text": null,
+        "revision": 3,
+        "submitted_at": "2026-12-05T09:32:51.619431Z",
+        "grading_status": "graded",
+        "feedback_available": true
+      }
+    ],
+    "conversation": null,
+    "active_jobs": [],
+    "evaluation": {
+      "evaluation_id": "39e9227d-de18-4a26-91f6-1cdf64d0e7f3",
+      "attempt_id": "fa9f03e6-723b-41a1-9a4c-811d5189750d",
+      "status": "completed",
+      "overall_score": 100.0,
+      "max_score": 100.0,
+      "rubric_version": "listening-quiz-v1",
+      "summary": "3 of 3 answers correct.",
+      "corrected_text": null,
+      "feedback_payload": {
+        "schema_version": 1,
+        "corrections": [],
+        "limitations": []
+      },
+      "criteria": [],
+      "quiz_summary": {
+        "question_count": 3,
+        "graded_count": 3,
+        "correct_count": 3,
+        "awarded_points": 3.0,
+        "max_points": 3.0
+      },
+      "created_at": "2026-12-05T09:32:51.619431Z",
+      "completed_at": "2026-12-05T09:32:51.619431Z"
+    }
+  },
+  "answer_feedback": [
+    {
+      "answer_id": "46695352-bbbe-415d-821d-1c65d5798c76",
+      "question_id": "e86ebe61-6a7e-47bb-8040-63198f79233a",
+      "grading_status": "graded",
+      "awarded_points": 1.0,
+      "max_points": 1.0,
+      "is_correct": true,
+      "correct_option_id": "b676935e-2304-4394-b9fa-2b1df7f07816",
+      "reference_answer": null,
+      "explanation": "One speaker says: Daeng brought a blue kite to the festival.",
+      "evidence_spans": [
+        {
+          "start": 84,
+          "end": 126,
+          "original": "Daeng brought a blue kite to the festival."
+        }
+      ]
+    },
+    {
+      "answer_id": "fd978ba6-0ddb-43a4-a0e6-bf9c3aed52c5",
+      "question_id": "6380c2c1-17f5-4c5f-8296-fde05d8f4599",
+      "grading_status": "graded",
+      "awarded_points": 1.0,
+      "max_points": 1.0,
+      "is_correct": true,
+      "correct_option_id": "ff885624-0e92-4402-908d-01aabe6b0966",
+      "reference_answer": null,
+      "explanation": "One speaker says: Rina met her friends near the old market.",
+      "evidence_spans": [
+        {
+          "start": 157,
+          "end": 198,
+          "original": "Rina met her friends near the old market."
+        }
+      ]
+    },
+    {
+      "answer_id": "2e5cd172-dec2-4950-8cce-b981139bc65d",
+      "question_id": "ae068199-6792-4cdd-bd44-403c19b8b5c8",
+      "grading_status": "graded",
+      "awarded_points": 1.0,
+      "max_points": 1.0,
+      "is_correct": true,
+      "correct_option_id": "75fb5607-e17a-4c4f-8e31-920cf33d180b",
+      "reference_answer": null,
+      "explanation": "One speaker says: Andi bought a chicken sandwich for lunch.",
+      "evidence_spans": [
+        {
+          "start": 228,
+          "end": 269,
+          "original": "Andi bought a chicken sandwich for lunch."
+        }
+      ]
+    }
+  ],
+  "transcript": {
+    "exercise_id": "e6cc1ccc-3b73-4e02-ace1-0842a444a90b",
+    "transcript": "Nadia: Hi! Do you have a minute to talk about Sekolah?\nRaka: Did you hear the news? Daeng brought a blue kite to the festival.\nNadia: Did you hear the news? Rina met her friends near the old market.\nRaka: Did you hear the news? Andi bought a chicken sandwich for lunch.\nNadia: That sounds fun. I want to hear more about Sekolah.\nRaka: We talked about it with our friends after school.\nNadia: Everyone had a different idea, and that made it interesting.\nRaka: I think we should plan something together next week.\nNadia: Good idea. Let's ask the others tomorrow morning.\nRaka: Sure. See you at school then.\nNadia: That sounds fun. I want to hear more about Sekolah.\nRaka: We talked about it with our friends after school.\nNadia: Everyone had a different idea, and that made it interesting.",
+    "evidence": [
+      {
+        "question_id": "e86ebe61-6a7e-47bb-8040-63198f79233a",
+        "spans": [
+          {
+            "start": 84,
+            "end": 126,
+            "original": "Daeng brought a blue kite to the festival."
+          }
+        ]
+      },
+      {
+        "question_id": "6380c2c1-17f5-4c5f-8296-fde05d8f4599",
+        "spans": [
+          {
+            "start": 157,
+            "end": 198,
+            "original": "Rina met her friends near the old market."
+          }
+        ]
+      },
+      {
+        "question_id": "ae068199-6792-4cdd-bd44-403c19b8b5c8",
+        "spans": [
+          {
+            "start": 228,
+            "end": 269,
+            "original": "Andi bought a chicken sandwich for lunch."
+          }
+        ]
+      }
+    ]
+  },
+  "messages": []
+}

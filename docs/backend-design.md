@@ -36,6 +36,11 @@ Derived implementation choices for this revision:
 - Vocabulary is generated with the Reading passage and is available before the quiz.
 - Registration includes a student/teacher profile label. Both roles initially have
   identical self-practice permissions. A self-selected teacher role grants no student access.
+- Students choose their class (e.g. X-A, grade 10) when they register. There is no student
+  ID number. Classes are managed on the server (`make prod-classes`).
+- The web admin is a separate `admin` role. It cannot be registered; admins are created on
+  the server (`make prod-create-admin`). Admins read every student's progress and results
+  (not voice recordings) and may only move students between classes or deactivate them.
 - A random topic request resolves to a real active catalog topic before an exercise is ready.
 - Initial content labels map `beginner -> Easy/A2`, `intermediate -> Medium/B1`,
   `advanced -> Hard/B2`. These are generation targets, not measured learner levels.
@@ -304,7 +309,8 @@ Correction count, word count, display initials, and dashboard labels are derived
 
 | Method and path | Request fields | Success response |
 |---|---|---|
-| `POST /auth/register` | `email: string`, `display_name: string`, `password: string`, `password_confirmation: string`, `user_role: student|teacher` | 201 `User`; frontend proceeds to login. Password confirmation is never stored. |
+| `POST /auth/register` | `email: string`, `display_name: string`, `password: string`, `password_confirmation: string`, `user_role: student|teacher`, `class_id: uuid` (students only, required) | 201 `User`; frontend proceeds to login. Password confirmation is never stored. |
+| `GET /classes` | Public; no body | 200 `{items: [{class_id, name, grade}]}` ordered by grade, name; the register screen's class choices |
 | `POST /auth/login` | `email: string`, `password: string` | 200 `Tokens` |
 | `POST /auth/refresh` | `refresh_token: string` | 200 `Tokens`; old token is invalidated atomically |
 | `POST /auth/logout` | Bearer token; no body | 204; revoke the current session |
@@ -444,6 +450,32 @@ assessment at finish uses the original successful user recordings, never transcr
 pronunciation guesses. Set `pronunciation_assessment=false` until its assessor is verified.
 `live_transcription=false` is the initial capability. A future streaming endpoint can
 emit partial text without changing the mandatory persisted message shape.
+
+### Web admin
+
+Admin role only: students and teachers get 403 `FORBIDDEN`. Admins log in with
+`/auth/login`; the web admin then calls `GET /admin/me` to confirm the role.
+
+| Method and path | Request fields | Success response |
+|---|---|---|
+| `GET /admin/me` | No body | 200 `User` with `user_role: admin` |
+| `GET /admin/dashboard` | No body | 200 `{total_students, active_students, total_classes, average_score, modules: ModuleScore[], grades: GradePerformance[], recent: RecentActivity[]}` |
+| `GET /admin/students` | `query`, `grade`, `class_id`, `page` (1-based), `page_size` (≤100) | 200 `{items: StudentSummary[], page, page_size, total}` ordered by name |
+| `GET /admin/students/{student_id}` | No body | 200 `{student, learning_time_seconds, modules, history: ExerciseRecord[]}` |
+| `PATCH /admin/students/{student_id}` | `class_id?: uuid`, `account_status?: active|deactivated` | 200 `StudentSummary`; deactivation ends sessions at once |
+| `GET /admin/students/{student_id}/attempts/{attempt_id}` | No body | 200 `{student, record, time_spent_seconds, attempt: AttemptDetail, answer_feedback, transcript, messages}`; completed attempts only; message audio is always null |
+| `GET /admin/classes` | `grade` | 200 `{items: ClassSummary[]}` |
+| `GET /admin/classes/{class_id}` | No body | 200 `ClassSummary`; its students via `/admin/students?class_id=` |
+
+Definitions used by every admin view:
+
+- **Score** is 0–100: the evaluation's overall score divided by its maximum. Speaking usually
+  has no overall band (audio criteria are unassessed), so it averages the assessed criteria
+  (each score / max). `raw_score` keeps the AI's own scale. Practice scores, not IELTS/CEFR.
+- **Completed exercise**: attempt status `completed`. Averages ignore exercises without a score.
+- **Active student**: any exercise activity in the last 7 days.
+- **Learning time**: per attempt, start to submission (or last activity), capped at 60 minutes.
+- **Grade performance** averages student averages, so each student counts once.
 
 ### Example: saved Writing draft
 

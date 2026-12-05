@@ -49,7 +49,6 @@ class PageResult<T> {
 class StudentSummary {
   const StudentSummary({
     required this.id,
-    required this.studentNumber,
     required this.name,
     required this.email,
     required this.grade,
@@ -59,17 +58,19 @@ class StudentSummary {
     required this.completedExercises,
     required this.active,
     required this.lastActive,
+    this.accountActive = true,
   });
 
+  /// Internal id (used in URLs). Students are recognised by name, email and class:
+  /// the school has no student ID numbers in this system.
   final String id;
-
-  /// School student ID shown in the tables (e.g. STD-001).
-  final String studentNumber;
   final String name;
   final String email;
-  final int grade;
-  final String classId;
-  final String className;
+
+  /// Null only for students who registered before classes existed.
+  final int? grade;
+  final String? classId;
+  final String? className;
 
   /// 0–100, null when the student has no graded exercise yet.
   final double? averageScore;
@@ -77,7 +78,12 @@ class StudentSummary {
   final bool active;
   final DateTime? lastActive;
 
+  /// False when the account was deactivated (cannot log in).
+  final bool accountActive;
+
   String get initials => initialsOf(name);
+  String get gradeLabel => grade?.toString() ?? '–';
+  String get classLabel => className ?? 'No class';
 }
 
 class ModuleScore {
@@ -103,7 +109,7 @@ class SchoolClass {
   final String id;
   final String name; // X-A
   final int grade;
-  final String homeroom;
+  final String? homeroom; // homeroom teacher, optional
   final int studentCount;
   final int activeCount;
   final double? averageScore;
@@ -126,7 +132,7 @@ class ExerciseRecord {
   final String title;
   final String topic;
   final DateTime completedAt;
-  final double score; // 0–100
+  final double? score; // 0–100, null when the AI could not score it
 }
 
 class StudentDetail {
@@ -239,7 +245,7 @@ class ModuleActivity {
   const ModuleActivity({required this.skill, required this.submissions, required this.average});
   final Skill skill;
   final int submissions;
-  final double average;
+  final double? average;
 }
 
 class GradePerformance {
@@ -250,7 +256,7 @@ class GradePerformance {
     required this.classes,
   });
   final int grade;
-  final double average;
+  final double? average;
   final int students;
   final int classes;
 }
@@ -275,7 +281,7 @@ class DashboardSummary {
   final int totalStudents;
   final int activeStudents;
   final int totalClasses;
-  final double averageScore;
+  final double? averageScore;
   final List<ModuleActivity> modules;
   final List<GradePerformance> grades;
   final List<RecentActivity> recent;

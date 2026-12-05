@@ -43,6 +43,12 @@ class DemoAdminRepository implements AdminRepository {
   Future<void> logout() => _delay(() {});
 
   @override
+  Future<AdminUser?> restore() async => null;
+
+  @override
+  Stream<void> get sessionExpired => const Stream.empty();
+
+  @override
   Future<DashboardSummary> dashboard() => _delay(() {
         final all = [for (final h in _history.values) ...h];
         final modules = [
@@ -95,7 +101,7 @@ class DemoAdminRepository implements AdminRepository {
           if (grade != null && s.grade != grade) return false;
           if (classId != null && s.classId != classId) return false;
           if (q.isEmpty) return true;
-          return s.name.toLowerCase().contains(q) || s.studentNumber.toLowerCase().contains(q);
+          return s.name.toLowerCase().contains(q) || s.email.toLowerCase().contains(q);
         }).toList();
         final start = ((page - 1) * pageSize).clamp(0, matches.length);
         final end = (start + pageSize).clamp(0, matches.length);
@@ -237,7 +243,6 @@ class DemoAdminRepository implements AdminRepository {
           _learningTime[id] = Duration(minutes: minutes);
           members.add(StudentSummary(
             id: id,
-            studentNumber: 'STD-${number.toString().padLeft(3, '0')}',
             name: '$first $last',
             email: '${first.toLowerCase()}.${last.toLowerCase()}$number@sman10gowa.sch.id',
             grade: grade,
@@ -266,10 +271,11 @@ class DemoAdminRepository implements AdminRepository {
     }
   }
 
-  static double? _avg(Iterable<double> values) {
+  /// Average of the scored values (nulls are ignored), or null when there are none.
+  static double? _avg(Iterable<double?> values) {
     var sum = 0.0;
     var n = 0;
-    for (final v in values) {
+    for (final v in values.nonNulls) {
       sum += v;
       n++;
     }
@@ -288,7 +294,7 @@ class DemoAdminRepository implements AdminRepository {
   // --------------------------------------------------------- exercise detail
 
   ExerciseDetail _detail(StudentSummary student, ExerciseRecord record) {
-    final score = record.score;
+    final score = record.score ?? 0;
     final minutes = Duration(minutes: 12 + record.id.hashCode.abs() % 20);
     switch (record.skill) {
       case Skill.writing:

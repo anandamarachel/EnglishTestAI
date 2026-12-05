@@ -302,7 +302,7 @@ class StudentNameCell extends StatelessWidget {
                     style: AdminText.body(size: 13.5, weight: FontWeight.w600),
                     overflow: TextOverflow.ellipsis),
                 Text(
-                  showClass ? 'Grade ${student.grade} • ${student.className}' : student.email,
+                  showClass ? 'Grade ${student.gradeLabel} • ${student.classLabel}' : student.email,
                   style: AdminText.small,
                   overflow: TextOverflow.ellipsis,
                 ),

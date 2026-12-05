@@ -39,6 +39,7 @@ from app.modules.auth.schemas import (
     ResetPasswordRequest,
     TokensOut,
 )
+from app.modules.school.models import SchoolClass
 from app.modules.users.models import User
 from app.modules.users.service import to_user_out
 
@@ -80,6 +81,13 @@ class AuthService:
         self._check_password_policy(data.password)
         if data.password_confirmation != data.password:
             raise validation_error("password_confirmation", "Passwords do not match.")
+        if data.user_role == "student":
+            if data.class_id is None:
+                raise validation_error("class_id", "Choose your class.")
+            if await self.db.get(SchoolClass, data.class_id) is None:
+                raise validation_error("class_id", "This class does not exist.")
+        elif data.class_id is not None:
+            raise validation_error("class_id", "Only students belong to a class.")
         if await self.db.scalar(select(User.user_id).where(User.email == data.email)):
             raise _email_taken()
         user = User(
@@ -87,6 +95,7 @@ class AuthService:
             display_name=data.display_name,
             password_hash=await self.passwords.hash(data.password),
             user_role=data.user_role,
+            class_id=data.class_id,
         )
         self.db.add(user)
         try:

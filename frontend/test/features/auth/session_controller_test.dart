@@ -73,12 +73,15 @@ void main() {
           password: 'password123',
           passwordConfirmation: 'password123',
           role: 'student',
+          classId: classJson['class_id']! as String,
         );
 
     expect(c.read(currentUserProvider)?.email, 'rina@example.test');
+    expect(c.read(currentUserProvider)?.schoolClass?.name, 'X-A');
     expect((await storage.read())?.accessToken, 'a1');
     final register = backend.sent.firstWhere((r) => r.path == '/auth/register');
     expect((register.body as Map)['user_role'], 'student');
+    expect((register.body as Map)['class_id'], classJson['class_id']);
   });
 
   test('session ended while using the app: state becomes expired', () async {

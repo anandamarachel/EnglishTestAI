@@ -40,7 +40,7 @@ def test_migration_roundtrip_and_real_readiness() -> None:
         with engine.connect() as connection:
             assert (
                 connection.execute(text("SELECT version_num FROM alembic_version")).scalar()
-                == "0002"
+                == "0003"
             )
             assert set(inspect(connection).get_table_names()) == {
                 "alembic_version",

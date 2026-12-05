@@ -51,6 +51,10 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
       await ref.read(adminSessionProvider.notifier).login(email: email, password: _password.text);
     } on InvalidCredentialsException {
       if (mounted) setState(() => _error = 'Incorrect email or password.');
+    } on NotAdminException {
+      if (mounted) {
+        setState(() => _error = 'This account is not an admin. Sign in with an admin account.');
+      }
     } catch (_) {
       if (mounted) setState(() => _error = 'Could not sign in. Please try again.');
     } finally {
@@ -167,7 +171,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
               textAlign: TextAlign.center,
               style: AdminText.small,
             ),
-            if (kDebugMode) ...[
+            if (kDebugMode && ref.watch(adminRepositoryProvider) is DemoAdminRepository) ...[
               const SizedBox(height: 16),
               Container(
                 padding: const EdgeInsets.all(10),
