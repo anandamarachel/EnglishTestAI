@@ -9,6 +9,7 @@ import 'package:english_day/core/widgets/common.dart';
 import 'package:english_day/features/auth/application/session_controller.dart';
 import 'package:english_day/features/auth/presentation/login_screen.dart';
 import 'package:english_day/features/dashboard/data/dashboard.dart';
+import 'package:english_day/features/history/presentation/history_screen.dart';
 import 'package:english_day/features/listening/presentation/listening_screen.dart';
 import 'package:english_day/features/profile/presentation/profile_screen.dart';
 import 'package:english_day/features/reading/application/reading_session.dart';
@@ -150,8 +151,16 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> with RouteAwa
               ),
               const SizedBox(height: 28),
             ],
-            Text('Latihan', style: AppText.h3),
-            const SizedBox(height: 12),
+            Row(
+              children: [
+                Expanded(child: Text('Latihan', style: AppText.h3)),
+                AppTextAction(
+                  label: 'Riwayat',
+                  onPressed: () => _push(const HistoryScreen()),
+                ),
+              ],
+            ),
+            const SizedBox(height: 4),
             _MenuTile(
               icon: Icons.edit_outlined,
               iconColor: AppColors.primary,

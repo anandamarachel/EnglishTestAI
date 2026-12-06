@@ -5,11 +5,12 @@ import 'package:dio/dio.dart';
 
 /// One recorded request.
 class SentRequest {
-  SentRequest(this.method, this.path, this.headers, this.body);
+  SentRequest(this.method, this.path, this.headers, this.body, [this.query = const {}]);
   final String method;
   final String path;
   final Map<String, dynamic> headers;
   final Object? body;
+  final Map<String, dynamic> query;
 }
 
 /// Reply for a request: status + JSON body (+ headers).
@@ -46,6 +47,7 @@ class FakeBackend implements HttpClientAdapter {
       options.uri.path.replaceFirst(RegExp(r'^/api/v1'), ''),
       Map.of(options.headers),
       options.data,
+      Map.of(options.queryParameters),
     );
     sent.add(request);
     final handler = routes['${request.method} ${request.path}'];
